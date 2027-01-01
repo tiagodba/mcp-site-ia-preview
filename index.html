@@ -1035,12 +1035,12 @@ function render(){
 render();
 document.getElementById("filters").addEventListener("click",function(e){
   var b=e.target.closest(".fbtn");if(!b)return;
-  document.querySelectorAll(".fbtn").forEach(function(x){x.classList.remove("on")});
+  document.querySelectorAll("#filters .fbtn").forEach(function(x){x.classList.remove("on")});
   b.classList.add("on");activeFilter=b.dataset.filter;render();
 });
 function setFilter(f){
   activeFilter=f;
-  document.querySelectorAll(".fbtn").forEach(function(x){x.classList.toggle("on",x.dataset.filter===f)});
+  document.querySelectorAll("#filters .fbtn").forEach(function(x){x.classList.toggle("on",x.dataset.filter===f)});
   render();
 }
 document.querySelectorAll("[data-goto]").forEach(function(c){
@@ -1276,7 +1276,7 @@ function confirmAnswer(){
   feed.innerHTML=(right?'<b class="ok">✓ Acertou, guerreiro.</b>':'<b class="no">✗ Caiu na pegadinha. Gabarito: '+LETTERS[item.a]+".</b>")+"<p>"+item.w+"</p>";
   feed.classList.add("show");
   var last=quizIdx===Q.questions.length-1;
-  var actions=document.querySelector(".qactions");
+  var actions=document.querySelector("#quizBody .qactions");
   actions.innerHTML='<button class="btn btn-gold" id="qNext">'+(last?"Ver meu placar":"Próxima questão →")+"</button>";
   document.getElementById("qNext").addEventListener("click",function(){
     if(last)renderScore();else{quizIdx++;renderQuestion()}
