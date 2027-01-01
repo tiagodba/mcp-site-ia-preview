@@ -614,7 +614,71 @@ footer nav a:hover{color:var(--gold2)}
 .promo-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .promo-actions .btn{min-height:46px;padding:10px 12px;font-size:.92rem}
 .promo-actions .wide{grid-column:1/-1}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* ===== missão questões: filme animado + respostas animadas ===== */
+.quiz-film{position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:22px;min-height:158px;display:flex;align-items:center;gap:22px;padding:24px 28px;background:radial-gradient(90% 160% at 88% 0%,#17457e 0%,#0a2140 48%,#04101f 100%)}
+.quiz-film::before{content:"";position:absolute;left:0;right:0;bottom:20px;height:6px;background:repeating-linear-gradient(90deg,var(--gold) 0 42px,transparent 42px 78px);opacity:.55;animation:filmRoad .7s linear infinite}
+.quiz-film::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(3,11,22,.55));pointer-events:none}
+@keyframes filmRoad{to{background-position-x:-78px}}
+.film-scan{position:absolute;top:0;bottom:0;width:110px;background:linear-gradient(90deg,transparent,rgba(246,207,107,.13),transparent);animation:filmScan 3.4s ease-in-out infinite;pointer-events:none}
+@keyframes filmScan{0%,100%{left:-120px}50%{left:calc(100% - 10px)}}
+.film-shield{position:relative;z-index:2;flex:none;width:92px;height:92px;border:2px solid var(--gold);border-radius:18px 18px 30px 30px;display:grid;place-items:center;background:rgba(3,11,22,.72);animation:filmFloat 2.6s ease-in-out infinite}
+.film-shield .skull{font-size:3.1rem;line-height:1;color:var(--gold2)}
+.film-shield .lights{position:absolute;top:-13px;left:50%;transform:translateX(-50%);display:flex;gap:5px}
+.film-shield .lights i{width:26px;height:11px;border-radius:6px;display:block}
+.film-shield .lights .lr{background:#e05252;box-shadow:0 0 18px rgba(224,82,82,.9);animation:filmBlink .55s steps(1) infinite}
+.film-shield .lights .lb{background:#2f7fe0;box-shadow:0 0 18px rgba(47,127,224,.9);animation:filmBlink .55s steps(1) infinite reverse}
+@keyframes filmBlink{0%,49%{opacity:1}50%,100%{opacity:.18}}
+@keyframes filmFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.film-copy{position:relative;z-index:2;min-width:0}
+.film-copy .film-kicker{color:var(--gold);font-weight:800;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase}
+.film-copy h3{font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:.98;text-transform:uppercase;margin:4px 0 6px}
+.film-copy h3 em{font-style:normal;color:var(--gold)}
+.film-word{display:inline-block;color:var(--gold2);font-weight:800}
+.film-word.swap{animation:filmWord .45s ease}
+@keyframes filmWord{0%{opacity:0;transform:translateY(9px)}100%{opacity:1;transform:none}}
+.film-copy p{color:var(--mut);font-size:.97rem;max-width:560px}
+.film-badges{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.film-badges span{border:1px solid var(--line);background:rgba(3,11,22,.6);color:var(--gold2);font-size:.8rem;font-weight:700;padding:5px 11px;border-radius:999px}
+@media(max-width:640px){.quiz-film{padding:20px 18px;gap:16px;min-height:0}.film-shield{width:66px;height:66px;border-radius:14px 14px 22px 22px}.film-shield .skull{font-size:2.2rem}.film-copy p{font-size:.92rem}}
+.quiz-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.quiz-controls .qc-label{color:var(--dim);font-size:.84rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-right:2px}
+.qmode{border:1px solid var(--line2);background:rgba(3,11,22,.5);color:var(--mut);padding:10px 16px;border-radius:999px;font:inherit;font-weight:700;font-size:.92rem;cursor:pointer;min-height:42px}
+.qmode.on{background:rgba(232,179,58,.16);color:var(--gold2);border-color:var(--gold)}
+.qsubjects{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.qsubj-chip{border:1px solid var(--line2);background:rgba(3,11,22,.45);color:var(--mut);padding:8px 13px;border-radius:999px;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;min-height:38px}
+.qsubj-chip b{color:var(--gold2)}
+.qsubj-chip:hover{border-color:var(--gold)}
+.qsubj-chip.on{background:var(--gold);color:#1a1200;border-color:var(--gold)}
+.qsubj-chip.on b{color:#1a1200}
+.q-enter{animation:qIn .38s ease}
+@keyframes qIn{0%{opacity:0;transform:translateX(26px)}100%{opacity:1;transform:none}}
+.qbar i{position:relative;transition:width .55s cubic-bezier(.22,1,.36,1)}
+.qbar i::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.28) 0 10px,transparent 10px 20px);animation:qStripes .8s linear infinite}
+@keyframes qStripes{to{background-position-x:28px}}
+.qstreak{border:1px solid var(--line);background:rgba(232,179,58,.12);color:var(--gold2);font-weight:800;font-size:.84rem;padding:4px 11px;border-radius:999px}
+.qstreak.pop{animation:qPop .45s ease}
+.qopt{position:relative;transition:border-color .15s,background .15s,transform .15s}
+.qopt.sel{transform:translateX(4px)}
+.qopt.right{animation:qPop .5s ease;box-shadow:0 0 0 1px var(--green),0 10px 30px rgba(37,211,102,.16)}
+.qopt.wrong{animation:qShake .45s ease;box-shadow:0 0 0 1px #e05252}
+.qopt.right::after,.qopt.wrong::after{position:absolute;top:-13px;right:12px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:.95rem;color:#06130a;animation:qBadge .45s cubic-bezier(.34,1.8,.64,1)}
+.qopt.right::after{content:"✓";background:var(--green)}
+.qopt.wrong::after{content:"✗";background:#ff7b7b;color:#2a0505}
+.qopt.dim{opacity:.48}
+@keyframes qPop{0%{transform:scale(1)}35%{transform:scale(1.025)}100%{transform:scale(1)}}
+@keyframes qShake{0%,100%{transform:none}20%{transform:translateX(-7px)}45%{transform:translateX(6px)}70%{transform:translateX(-4px)}90%{transform:translateX(2px)}}
+@keyframes qBadge{0%{transform:scale(0) rotate(-40deg)}100%{transform:scale(1) rotate(0)}}
+.qfeed.show{animation:qFeedIn .45s cubic-bezier(.22,1,.36,1)}
+@keyframes qFeedIn{0%{opacity:0;transform:translateY(16px) scale(.985)}100%{opacity:1;transform:none}}
+.qstamp{display:inline-block;font-family:"Barlow Condensed",Barlow,sans-serif;font-size:1.35rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:2.5px solid currentColor;border-radius:8px;padding:2px 14px;transform:rotate(-3deg);animation:qStamp .45s cubic-bezier(.34,1.6,.64,1)}
+.qstamp.ok{color:#7fe7a8}.qstamp.no{color:#ff9a9a}
+@keyframes qStamp{0%{opacity:0;transform:rotate(-14deg) scale(2.1)}60%{opacity:1}100%{opacity:1;transform:rotate(-3deg) scale(1)}}
+.qconfetti{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:5}
+.qconfetti span{position:absolute;top:-14px;width:9px;height:14px;border-radius:2px;animation:qFall linear forwards}
+@keyframes qFall{to{transform:translateY(560px) rotate(680deg);opacity:.15}}
+.qring{animation:qRingIn .7s cubic-bezier(.34,1.4,.64,1)}
+@keyframes qRingIn{0%{transform:scale(.6) rotate(-14deg);opacity:0}100%{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.quiz-film::before,.film-scan,.film-shield,.film-shield .lights i,.film-word.swap,.q-enter,.qbar i::after,.qopt.right,.qopt.wrong,.qopt.right::after,.qopt.wrong::after,.qfeed.show,.qstamp,.qring,.qstreak.pop{animation:none}.qconfetti{display:none}}
 </style>
 </head>
 <body>
@@ -651,9 +715,9 @@ footer nav a:hover{color:var(--gold2)}
     <div class="hero-proof">
       <span><b>603 págs.</b> de apostila PCTO</span>
       <span><b>50 questões/dia</b> no grupo Missão PCTO</span>
-      <span><b>9 aulões</b> TJ-SP em áudio e vídeo</span><span><b>30 questões grátis</b> com placar na hora</span>
+      <span><b>9 aulões</b> TJ-SP em áudio e vídeo</span><span><b>100 questões grátis</b> — 25 por concurso, edital inteiro</span>
     </div>
-    <a class="news-pill" href="#novidades"><span class="dot" aria-hidden="true"></span>Novidade de hoje: apostila de Português GRÁTIS para baixar →</a>
+    <a class="news-pill" href="#novidades"><span class="dot" aria-hidden="true"></span>Novidade de hoje: 100 questões grátis — 25 por concurso, edital inteiro →</a>
   </div></div>
 </div>
 
@@ -700,6 +764,15 @@ footer nav a:hover{color:var(--gold2)}
         <button class="fbtn" data-news-filter="canais">Canais</button>
       </div>
       <div class="news-feed" id="newsFeed">
+        <article class="nitem" data-news-cat="questoes">
+          <div class="ndate"><b>01</b><span>jan 2027</span></div>
+          <div class="nbody">
+            <p class="nmeta"><span class="ntag">Questões</span><span class="nwhen" data-news-when="2027-01-01">Hoje</span></p>
+            <h3>Banco de questões ampliado: 100 grátis</h3>
+            <p>Agora são <strong>25 questões por concurso</strong> — PCTO, PCMG, TJ-SP e a estreia do <strong>Metrô-DF</strong> — cobrindo <strong>todas as matérias do edital</strong>, com resposta animada e gabarito comentado. Dá para encarar o edital completo, o treino rápido de 10 ou uma matéria só.</p>
+            <a class="nact" href="#questoes">Treinar agora, grátis →</a>
+          </div>
+        </article>
         <article class="nitem" data-news-cat="materiais">
           <div class="ndate"><b>01</b><span>jan 2027</span></div>
           <div class="nbody">
@@ -814,15 +887,32 @@ footer nav a:hover{color:var(--gold2)}
 
 <section id="questoes" style="padding-top:0"><div class="wrap">
   <div class="sec-head reveal">
-    <div><p class="eyebrow">Teste grátis · sem cadastro</p><h2>10 questões pesadas.<br>Placar na hora.</h2></div>
-    <p>Escolha seu concurso e encare 10 questões no padrão da banca, com gabarito comentado. No fim, você vê onde está forte, onde está sangrando ponto — e qual material fecha o buraco.</p>
+    <div><p class="eyebrow">Teste grátis · sem cadastro</p><h2>100 questões pesadas.<br>Edital inteiro.</h2></div>
+    <p>São <strong>25 questões por concurso</strong> — PCTO, PCMG, TJ-SP e Metrô-DF — cobrindo todas as matérias do edital, no padrão da banca e com gabarito comentado e animado. Encare o edital completo, faça o treino rápido de 10 ou ataque uma matéria só. No fim, o placar mostra onde você está forte e onde está sangrando ponto.</p>
   </div>
-  <div class="quiz-shell reveal">
+  <div class="quiz-shell reveal" id="quizShell">
+    <div class="quiz-film" aria-hidden="true">
+      <span class="film-scan"></span>
+      <div class="film-shield"><span class="lights"><i class="lr"></i><i class="lb"></i></span><span class="skull">☠</span></div>
+      <div class="film-copy">
+        <p class="film-kicker">Missão Questões MCP</p>
+        <h3>Agora cai <em class="film-word" id="filmWord">Processo Penal</em></h3>
+        <p>Todas as matérias do edital entram na bateria — e cada resposta vem com carimbo, comentário e a pegadinha desmontada.</p>
+        <div class="film-badges"><span>100 questões grátis</span><span>4 concursos</span><span>Cebraspe · FGV · Vunesp · Quadrix</span></div>
+      </div>
+    </div>
     <div class="quiz-tabs" id="quizTabs" role="group" aria-label="Escolher concurso do teste">
       <button class="qtab on" data-quiz="pcto">PCTO · Cebraspe</button>
       <button class="qtab" data-quiz="pcmg">PCMG · FGV</button>
       <button class="qtab" data-quiz="tjsp">TJ-SP · Vunesp</button>
+      <button class="qtab" data-quiz="metro">Metrô-DF · Quadrix</button>
     </div>
+    <div class="quiz-controls" id="quizModes" role="group" aria-label="Modo de treino">
+      <span class="qc-label">Modo</span>
+      <button class="qmode on" data-mode="all">Edital completo · 25 questões</button>
+      <button class="qmode" data-mode="quick">Treino rápido · 10 questões</button>
+    </div>
+    <div class="qsubjects" id="quizSubjects" role="group" aria-label="Treinar por matéria do edital"></div>
     <div id="quizBody"></div>
   </div>
 </div></section>
@@ -1133,8 +1223,8 @@ function openProduct(id){
   else if(p.price==="Grátis"){acts='<button class="btn btn-gold" id="goCheckout">Quero entrar — grátis</button>'}
   else if(p.priceValue){acts='<button class="btn btn-gold" id="goCheckout">Comprar agora · '+p.price+"</button>"}
   else{acts='<button class="btn btn-gold" id="goCheckout">Pedir orçamento</button>'}
-  var quizKey=p.cat.indexOf("pcto")>-1?"pcto":(p.cat.indexOf("pcmg")>-1?"pcmg":(p.cat.indexOf("tjsp")>-1?"tjsp":null));
-  if(quizKey)acts+='<button class="btn btn-ghost" id="goQuiz">Testar 10 questões grátis</button>';
+  var quizKey=p.cat.indexOf("pcto")>-1?"pcto":(p.cat.indexOf("pcmg")>-1?"pcmg":(p.cat.indexOf("tjsp")>-1?"tjsp":(p.cat.indexOf("metro")>-1?"metro":null)));
+  if(quizKey)acts+='<button class="btn btn-ghost" id="goQuiz">Treinar 25 questões grátis</button>';
   acts+='<button class="btn btn-ghost" data-close>Voltar</button>';
   document.getElementById("mActions").innerHTML=acts;
   setStep(1);
@@ -1250,7 +1340,22 @@ pcto:{label:"PCTO · Oficial Investigador",banca:"Cebraspe (Certo/Errado)",produ
 {s:"Direito Administrativo",q:"Após a Lei nº 14.230/2021, a configuração de ato de improbidade administrativa exige dolo do agente; a mera culpa não basta.",o:["Certo","Errado"],a:0,w:"A reforma da Lei de Improbidade afastou a modalidade culposa: sem dolo, não há improbidade."},
 {s:"Direito Penal",q:"No crime de furto, se a subtração ocorre durante o repouso noturno, a pena é aumentada de um terço.",o:["Certo","Errado"],a:0,w:"CP, art. 155, § 1º: aumento de 1/3 no furto durante o repouso noturno — não confunda com as qualificadoras do § 4º, que mudam a pena-base."},
 {s:"Português",q:"Está correto o emprego da crase em: “O delegado referiu-se àquelas candidatas aprovadas.”",o:["Certo","Errado"],a:0,w:"“Referir-se” exige preposição “a”, que se funde ao pronome demonstrativo “aquelas”: àquelas. Crase correta e obrigatória aqui."},
-{s:"Informática",q:"No backup diferencial, são copiados apenas os arquivos alterados desde o último backup diferencial realizado.",o:["Certo","Errado"],a:1,w:"Isso é o backup incremental. O diferencial copia tudo o que mudou desde o último backup completo, ignorando os diferenciais anteriores."}
+{s:"Informática",q:"No backup diferencial, são copiados apenas os arquivos alterados desde o último backup diferencial realizado.",o:["Certo","Errado"],a:1,w:"Isso é o backup incremental. O diferencial copia tudo o que mudou desde o último backup completo, ignorando os diferenciais anteriores."},
+{s:"Português",q:"Está correta a frase: “Fazem dez anos que ele sonha com a farda da Polícia Civil.”",o:["Certo","Errado"],a:1,w:"“Fazer” indicando tempo decorrido é impessoal: faz dez anos. O mesmo raciocínio do “haver” existencial — os dois derrubam candidato toda prova."},
+{s:"Português",q:"Está correta a concordância em: “A maioria dos candidatos aprovados comemorou o resultado.”",o:["Certo","Errado"],a:0,w:"Com expressões partitivas como “a maioria de”, o verbo pode concordar com o núcleo (a maioria comemorou) ou com o termo mais próximo (comemoraram). As duas formas são aceitas."},
+{s:"Raciocínio Lógico",q:"A negação de “Todos os investigadores foram aprovados” é “Pelo menos um investigador não foi aprovado”.",o:["Certo","Errado"],a:0,w:"Negar o “todos” é afirmar que existe ao menos um fora da regra. “Nenhum foi aprovado” é o contrário, não a negação — e o Cebraspe vive dessa troca."},
+{s:"Informática",q:"Na autenticação de dois fatores, o código temporário gerado no celular funciona como um segundo fator, além da senha.",o:["Certo","Errado"],a:0,w:"Senha é o que você sabe; o código no aparelho é o que você tem. Dois fatores diferentes — é isso que torna a conta muito mais difícil de invadir."},
+{s:"Direitos Humanos",q:"Segundo a Declaração Universal dos Direitos Humanos, ninguém será submetido a tortura nem a tratamento ou castigo cruel, desumano ou degradante.",o:["Certo","Errado"],a:0,w:"Art. 5º da DUDH (1948), na letra. A Constituição repete a vedação no art. 5º, III, e ainda torna a tortura crime inafiançável e insuscetível de graça ou anistia."},
+{s:"Direito Constitucional",q:"O mandado de segurança protege direito líquido e certo não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade for autoridade pública.",o:["Certo","Errado"],a:0,w:"CF, art. 5º, LXIX. Guarde o trio: liberdade de locomoção é HC; informação pessoal é HD; o resto do direito líquido e certo é MS."},
+{s:"Direito Administrativo",q:"O servidor público nomeado para cargo de provimento efetivo adquire estabilidade após três anos de efetivo exercício, mediante avaliação especial de desempenho.",o:["Certo","Errado"],a:0,w:"CF, art. 41: três anos de efetivo exercício e avaliação especial por comissão instituída para essa finalidade. Estável não é intocável: perde o cargo nas hipóteses do § 1º."},
+{s:"Direito Penal",q:"Na tentativa, a pena do crime consumado é diminuída de um a dois terços, salvo disposição em contrário.",o:["Certo","Errado"],a:0,w:"CP, art. 14, parágrafo único. A redução é menor quanto mais perto o agente chegou da consumação — o famoso caminho do crime."},
+{s:"Direito Penal",q:"O erro sobre elemento constitutivo do tipo penal exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",o:["Certo","Errado"],a:0,w:"CP, art. 20: é o erro de tipo essencial. Sem dolo não há crime doloso; sobra a culpa, e só se o tipo culposo existir."},
+{s:"Direito Penal",q:"Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade.",o:["Certo","Errado"],a:0,w:"CP, art. 29. Autor e partícipe respondem pelo mesmo crime, mas a pena é individualizada — e participação de menor importância pode reduzir a pena de 1/6 a 1/3."},
+{s:"Processo Penal",q:"As provas obtidas por meios ilícitos são inadmissíveis no processo e devem ser desentranhadas dos autos.",o:["Certo","Errado"],a:0,w:"CF, art. 5º, LVI, e CPP, art. 157. E atenção à derivação: prova ilícita por derivação também é inadmissível, salvo fonte independente ou descoberta inevitável."},
+{s:"Processo Penal",q:"A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada.",o:["Certo","Errado"],a:0,w:"CF, art. 5º, LXII. No flagrante, o auto é encaminhado ao juiz em até 24 horas (CPP, art. 306) — prazo que a banca adora trocar por 48 ou 72."},
+{s:"Legislação Especial",q:"As medidas protetivas de urgência da Lei Maria da Penha podem ser concedidas independentemente da existência de inquérito policial ou de ação penal.",o:["Certo","Errado"],a:0,w:"Lei nº 11.340/2006, art. 19, com a redação da Lei nº 14.550/2023: a proteção não espera o processo. Havendo risco, a medida sai — e vigora enquanto persistir a ameaça."},
+{s:"Legislação Especial",q:"Portar arma de fogo de uso permitido sem autorização e em desacordo com determinação legal é crime punido com reclusão de 2 a 4 anos e multa.",o:["Certo","Errado"],a:0,w:"Estatuto do Desarmamento, art. 14. Não confunda com a posse irregular dentro de casa ou no trabalho (art. 12: detenção de 1 a 3 anos) — porte é na rua, posse é no imóvel."},
+{s:"Criminalística",q:"Ao chegar ao local do crime, a autoridade policial deve providenciar para que o estado das coisas não se altere até a chegada dos peritos criminais.",o:["Certo","Errado"],a:0,w:"É a preservação do local de crime: isolar, não mexer, não deixar a tropa pisar na cena. Vestígio alterado é prova perdida — e defesa agradecendo."}
 ]},
 pcmg:{label:"PCMG · Investigador",banca:"FGV",product:"pcmg",cta:"Quero a PCMG pré-edital",extra:null,questions:[
 {s:"Processo Penal",q:"Sobre o inquérito policial, assinale a afirmativa correta.",o:["A autoridade policial pode mandar arquivar os autos quando entender que o fato é atípico.","É procedimento judicial, presidido pelo juiz das garantias.","A autoridade policial não poderá mandar arquivar os autos de inquérito.","O Ministério Público não pode requisitar diligências à autoridade policial.","O indiciado tem direito ao contraditório pleno durante todo o inquérito."],a:2,w:"CPP, art. 17: a autoridade policial não poderá mandar arquivar autos de inquérito. Arquivamento é ato do MP, homologado na forma da lei."},
@@ -1262,7 +1367,22 @@ pcmg:{label:"PCMG · Investigador",banca:"FGV",product:"pcmg",cta:"Quero a PCMG 
 {s:"Português",q:"Assinale a frase em que a regência e a crase estão corretas:",o:["Assisti a aula e obedeci o regulamento.","Assisti à aula e obedeci ao regulamento.","Assisti à aula e obedeci o regulamento.","Assisti a aula e obedeci ao regulamento.","Assisti à aula e obedeci à regulamento."],a:1,w:"“Assistir” no sentido de presenciar é transitivo indireto (assistir a → à aula) e “obedecer” também pede preposição (obedecer a → ao regulamento)."},
 {s:"Português",q:"Assinale a alternativa em que o emprego da crase está correto:",o:["Chegaremos as oito horas e voltaremos a tarde.","Chegaremos às oito horas e voltaremos à tarde.","Chegaremos as oito horas e voltaremos à tarde.","Chegaremos às oito horas e voltaremos a tarde.","Chegaremos à oito horas e voltaremos à tarde."],a:1,w:"Hora determinada pede crase (às oito) e “à tarde” é locução adverbial feminina com crase. Antes de numeral sem artigo definido, não há crase (a oito metros)."},
 {s:"Legislação Especial",q:"Segundo a Lei nº 13.869/2019, os crimes de abuso de autoridade exigem, além do dolo, a finalidade específica de:",o:["obter vantagem econômica de qualquer natureza.","prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal.","cumprir ordem de superior hierárquico.","atender a interesse público relevante.","evitar responsabilização administrativa."],a:1,w:"Art. 1º, § 1º, da Lei de Abuso de Autoridade: sem essa finalidade específica, a conduta não se enquadra nos tipos da lei."},
-{s:"Direito Penal",q:"O direito de queixa ou de representação, salvo disposição em contrário, decai se não for exercido no prazo de:",o:["3 meses, contados do fato.","6 meses, contados do dia em que o ofendido veio a saber quem é o autor do crime.","1 ano, contados do fato.","2 anos, contados do conhecimento da autoria.","4 anos, contados do fato."],a:1,w:"CP, art. 103: 6 meses do conhecimento da autoria. Ressalva que a banca cobra: na violência doméstica contra a mulher, o prazo é de 12 meses."}
+{s:"Direito Penal",q:"O direito de queixa ou de representação, salvo disposição em contrário, decai se não for exercido no prazo de:",o:["3 meses, contados do fato.","6 meses, contados do dia em que o ofendido veio a saber quem é o autor do crime.","1 ano, contados do fato.","2 anos, contados do conhecimento da autoria.","4 anos, contados do fato."],a:1,w:"CP, art. 103: 6 meses do conhecimento da autoria. Ressalva que a banca cobra: na violência doméstica contra a mulher, o prazo é de 12 meses."},
+{s:"Português",q:"Assinale a frase correta quanto à regência do verbo “preferir”:",o:["Prefiro café do que chá.","Prefiro mais café que chá.","Prefiro café a chá.","Prefiro café do que a chá.","Prefiro mil vezes café do que chá."],a:2,w:"“Preferir” já carrega a ideia de “mais”: quem prefere, prefere uma coisa A outra. “Preferir do que” e “preferir mais” são os erros que a FGV planta nas alternativas."},
+{s:"Português",q:"Assinale a alternativa com concordância verbal correta:",o:["Chegou os relatórios da perícia.","Chegaram os relatórios da perícia.","Haviam muitos indícios no local.","Fazem cinco anos do fato.","Existem um suspeito e duas testemunhas."],a:1,w:"Sujeito posposto continua mandando no verbo: os relatórios chegaram. “Haver” existencial e “fazer” de tempo ficam no singular; com sujeito composto, “existem” pede plural dos dois lados."},
+{s:"Informática",q:"O malware que criptografa os arquivos da vítima e exige pagamento para liberar o acesso é o:",o:["spyware.","adware.","ransomware.","worm.","keylogger."],a:2,w:"Ransomware: sequestro de dados com pedido de resgate (ransom). Spyware espiona, keylogger registra teclas, worm se replica sozinho — cada um com sua assinatura."},
+{s:"Informática",q:"Na computação em nuvem, o modelo em que o usuário acessa um software pronto pela internet, sem instalá-lo, é o:",o:["IaaS.","PaaS.","SaaS.","backup local.","servidor dedicado."],a:2,w:"SaaS é software como serviço (o e-mail na web é o exemplo clássico). IaaS entrega infraestrutura e PaaS, plataforma para desenvolver — a FGV troca as siglas sem dó."},
+{s:"Direitos Humanos",q:"Segundo a Constituição, a prática da tortura é crime:",o:["afiançável, desde que o réu seja primário.","inafiançável e insuscetível de graça ou anistia.","punido apenas com multa.","de ação penal privada.","prescritível em dois anos."],a:1,w:"CF, art. 5º, XLIII: tortura, tráfico, terrorismo e crimes hediondos são inafiançáveis e insuscetíveis de graça ou anistia. O rol cai inteiro, um por um."},
+{s:"Direitos Humanos",q:"A pessoa presa em flagrante deve ser apresentada ao juiz para a audiência de custódia, em regra, no prazo de até:",o:["12 horas.","24 horas.","48 horas.","72 horas.","5 dias."],a:1,w:"CPP, art. 310: 24 horas após a prisão. Na audiência o juiz relaxa a prisão ilegal, converte em preventiva ou concede liberdade provisória — e confere se houve violência policial."},
+{s:"Direito Constitucional",q:"O habeas data é o remédio constitucional cabível para:",o:["proteger a liberdade de locomoção.","assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros de entidades governamentais ou de caráter público.","anular ato lesivo ao patrimônio público.","suprir a falta de norma regulamentadora.","proteger direito líquido e certo em geral."],a:1,w:"CF, art. 5º, LXXII. Locomoção é HC, direito líquido e certo é MS, omissão regulamentadora é mandado de injunção — o habeas data é só da informação pessoal."},
+{s:"Direito Constitucional",q:"Sobre a segurança pública, a Constituição estabelece que ela é:",o:["dever exclusivo das Forças Armadas.","dever do Estado, direito e responsabilidade de todos, exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio.","atribuição apenas dos municípios.","responsabilidade das polícias civis, dirigidas por promotores de Justiça.","exercida somente pela polícia federal."],a:1,w:"CF, art. 144, caput. E o detalhe que cai junto: as polícias civis são dirigidas por delegados de polícia de carreira (art. 144, § 4º)."},
+{s:"Direito Administrativo",q:"A responsabilidade civil do Estado por danos que seus agentes causarem a terceiros é, em regra:",o:["subjetiva, exigindo prova de culpa do agente.","objetiva, com direito de regresso contra o agente nos casos de dolo ou culpa.","inexistente quando o agente é concursado.","limitada ao valor do salário do agente.","dependente de condenação criminal prévia."],a:1,w:"CF, art. 37, § 6º: teoria do risco administrativo. A vítima não prova culpa do Estado; o Estado, depois, cobra do agente se houve dolo ou culpa."},
+{s:"Direito Administrativo",q:"O poder hierárquico permite à Administração, entre outras coisas:",o:["punir particulares sem processo.","delegar e avocar atribuições, dentro dos limites legais.","revogar leis inconvenientes.","criar tributos por portaria.","julgar crimes funcionais."],a:1,w:"Hierarquia é organização interna: delegar (passar para baixo), avocar (chamar para si), fiscalizar e rever atos dos subordinados. Punir particular é poder de polícia, não hierárquico."},
+{s:"Direito Penal",q:"Nos crimes cometidos sem violência ou grave ameaça, reparado o dano ou restituída a coisa até o recebimento da denúncia, a pena será reduzida de:",o:["1/6 a 1/3.","1/3 a 2/3.","metade.","2/3 a 5/6.","não há redução, apenas perdão judicial."],a:1,w:"CP, art. 16: arrependimento posterior, redução de 1/3 a 2/3. Não confunda com desistência voluntária e arrependimento eficaz (art. 15), que só punem os atos já praticados."},
+{s:"Processo Penal",q:"O mandado de busca domiciliar deve ser cumprido:",o:["a qualquer hora, inclusive de madrugada.","durante o dia, salvo consentimento do morador ou situação de flagrante.","apenas em dias úteis, das 9h às 18h.","somente com a presença do Ministério Público.","apenas após autorização do delegado."],a:1,w:"CF, art. 5º, XI: entrada forçada com ordem judicial só durante o dia. De noite, só flagrante, desastre, socorro ou consentimento do morador."},
+{s:"Processo Penal",q:"No interrogatório, o silêncio do acusado:",o:["importa confissão dos fatos.","pode ser interpretado em prejuízo da defesa.","não importará confissão e não poderá ser interpretado em prejuízo da defesa.","é proibido após o indiciamento.","só é permitido na fase judicial."],a:2,w:"CPP, art. 186, parágrafo único, e CF, art. 5º, LXIII: direito ao silêncio é garantia, não confissão. Quem cala não confessa — exerce um direito."},
+{s:"Legislação Especial",q:"Configura organização criminosa, segundo a Lei nº 12.850/2013, a associação de:",o:["2 ou mais pessoas, para qualquer crime.","3 ou mais pessoas, com pena máxima superior a 2 anos.","4 ou mais pessoas, estruturalmente ordenada e com divisão de tarefas, para obter vantagem mediante infrações penais com pena máxima superior a 4 anos, ou de caráter transnacional.","5 ou mais pessoas, apenas para crimes hediondos.","4 ou mais pessoas, exclusivamente para tráfico de drogas."],a:2,w:"Art. 1º, § 1º, da Lei das Organizações Criminosas: 4+ pessoas, estrutura, divisão de tarefas e o critério da pena ou da transnacionalidade. Associação criminosa do CP (art. 288) é 3+ — a FGV mistura os dois."},
+{s:"Medicina Legal",q:"Os livores cadavéricos (manchas de hipostase) formam-se pelo:",o:["enrijecimento dos músculos após a morte.","acúmulo do sangue nas partes mais baixas do corpo, por ação da gravidade.","resfriamento progressivo do corpo.","aparecimento de bolhas na pele.","escurecimento dos olhos."],a:1,w:"Morreu, o sangue para de circular e desce para as regiões de declive: são os livores, que ajudam a estimar o tempo da morte e se o corpo foi movido. Rigidez e resfriamento são outros fenômenos cadavéricos."}
 ]},
 tjsp:{label:"TJ-SP · Escrevente",banca:"Vunesp",product:"tjsp-auloes",cta:"Ouvir os 9 Aulões grátis",extra:"tjsp-apostila",extraCta:"Ver a apostila completa",questions:[
 {s:"Direito — Juizados",q:"Nos Juizados Especiais Cíveis (Lei nº 9.099/1995), a competência abrange causas cujo valor não exceda:",o:["20 salários mínimos.","40 salários mínimos.","60 salários mínimos.","100 salários mínimos.","500 salários mínimos."],a:1,w:"Lei nº 9.099/1995, art. 3º, I: até 40 salários mínimos. Não confunda com o Juizado da Fazenda Pública, que vai a 60."},
@@ -1274,29 +1394,98 @@ tjsp:{label:"TJ-SP · Escrevente",banca:"Vunesp",product:"tjsp-auloes",cta:"Ouvi
 {s:"Informática",q:"No Excel, para somar os valores das células de B2 até B10, a fórmula correta é:",o:["=SOMA(B2;B10)","=SOMA(B2:B10)","=TOTAL(B2:B10)","SOMA(B2:B10)","=B2+B10"],a:1,w:"Intervalo contínuo usa dois-pontos: =SOMA(B2:B10). Ponto e vírgula separa argumentos avulsos — somaria só B2 e B10."},
 {s:"Direito Processual Civil",q:"Segundo o CPC, na contagem de prazo em dias estabelecido por lei ou pelo juiz, computar-se-ão somente:",o:["os dias corridos, incluindo fins de semana.","os dias úteis.","os dias úteis e os feriados locais.","os dias corridos, excluído o dia do começo.","os dias em que houver expediente no tribunal de origem apenas."],a:1,w:"CPC, art. 219: prazos processuais em dias contam-se em dias úteis. Não confunda com prazos materiais, que seguem regra própria."},
 {s:"Direito Constitucional",q:"São princípios expressos da Administração Pública no art. 37, caput, da Constituição Federal, EXCETO:",o:["legalidade.","impessoalidade.","moralidade.","razoabilidade.","eficiência."],a:3,w:"O LIMPE: legalidade, impessoalidade, moralidade, publicidade e eficiência. Razoabilidade é princípio reconhecido, mas não está no caput do art. 37."},
-{s:"LBI",q:"Segundo a Lei Brasileira de Inclusão (Lei nº 13.146/2015), quando necessária, a avaliação da deficiência será:",o:["apenas médica, por perícia do INSS.","biopsicossocial, realizada por equipe multiprofissional e interdisciplinar.","exclusivamente psicológica.","feita somente com base em laudo de médico particular.","dispensada em qualquer hipótese."],a:1,w:"LBI, art. 2º, § 1º: avaliação biopsicossocial por equipe multiprofissional e interdisciplinar, considerando impedimentos, fatores socioambientais e limitações de desempenho."}
+{s:"LBI",q:"Segundo a Lei Brasileira de Inclusão (Lei nº 13.146/2015), quando necessária, a avaliação da deficiência será:",o:["apenas médica, por perícia do INSS.","biopsicossocial, realizada por equipe multiprofissional e interdisciplinar.","exclusivamente psicológica.","feita somente com base em laudo de médico particular.","dispensada em qualquer hipótese."],a:1,w:"LBI, art. 2º, § 1º: avaliação biopsicossocial por equipe multiprofissional e interdisciplinar, considerando impedimentos, fatores socioambientais e limitações de desempenho."},
+{s:"Português",q:"Assinale a alternativa em que a pontuação está correta:",o:["Os candidatos, aguardavam o início da prova.","Os candidatos aguardavam, o início da prova.","Os candidatos aguardavam o início da prova.","Os candidatos, aguardavam, o início da prova.","Os, candidatos aguardavam o início da prova."],a:2,w:"Vírgula entre sujeito e verbo é o erro que a Vunesp mais planta: “os candidatos” é o sujeito e não se separa do verbo “aguardavam”. Sujeito longo não autoriza a vírgula."},
+{s:"Português",q:"Assinale a frase correta quanto à concordância nominal:",o:["Seguem anexo as certidões solicitadas.","Seguem anexas as certidões solicitadas.","É proibida entrada de animais no fórum.","As certidões vão juntas e anexo ao processo.","Segue anexas a certidão solicitada."],a:1,w:"“Anexo” concorda com o substantivo: certidões anexas. E “é proibido” sem artigo fica invariável — com artigo, concorda: é proibida a entrada."},
+{s:"Matemática",q:"Um capital de R$ 1.000,00 aplicado a juros simples de 2% ao mês, durante 5 meses, rende juros de:",o:["R$ 50,00","R$ 100,00","R$ 102,00","R$ 200,00","R$ 1.100,00"],a:1,w:"Juros simples: 1.000 × 0,02 × 5 = 100. O montante seria 1.100 — a Vunesp coloca os dois na prova para pegar quem não lê se a pergunta pede juros ou montante."},
+{s:"Matemática",q:"Se 4 escreventes digitam 320 páginas em um dia, mantido o ritmo, 7 escreventes digitarão, em um dia:",o:["420 páginas.","480 páginas.","560 páginas.","640 páginas.","700 páginas."],a:2,w:"Cada escrevente faz 80 páginas por dia (320 ÷ 4); 7 × 80 = 560. Regra de três direta: mais gente, mais páginas, na mesma proporção."},
+{s:"Raciocínio Lógico",q:"A proposição “Se estudo, então passo” é logicamente equivalente a:",o:["Se passo, então estudo.","Se não estudo, então não passo.","Se não passo, então não estudo.","Estudo e passo.","Não estudo ou não passo."],a:2,w:"É a contrapositiva: nega os dois lados e inverte a ordem. A recíproca (“se passo, estudo”) e a inversa (“se não estudo, não passo”) são as armadilhas clássicas."},
+{s:"Informática",q:"No Microsoft Word, o atalho de teclado usado para desfazer a última ação é:",o:["Ctrl + Y.","Ctrl + Z.","Ctrl + X.","Ctrl + S.","Ctrl + P."],a:1,w:"Ctrl+Z desfaz; Ctrl+Y refaz. Ctrl+X recorta, Ctrl+S salva e Ctrl+P imprime — o quinteto que a Vunesp cobra em Informática básica."},
+{s:"Atualidades",q:"O Pix, sistema de pagamentos instantâneos criado pelo Banco Central, permite transferências:",o:["apenas em dias úteis, em horário bancário.","em segundos, a qualquer hora, inclusive fins de semana e feriados.","somente entre contas do mesmo banco.","apenas para pessoas jurídicas.","com compensação em dois dias úteis."],a:1,w:"O Pix funciona 24 horas por dia, 7 dias por semana, com liquidação em segundos. É o contraste com TED e DOC que as bancas exploram em Atualidades."},
+{s:"Direito Constitucional",q:"São direitos sociais previstos no art. 6º da Constituição Federal, EXCETO:",o:["educação.","saúde.","moradia.","propriedade privada.","transporte."],a:3,w:"O art. 6º lista educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, proteção à maternidade e à infância e assistência aos desamparados. Propriedade é direito individual do art. 5º."},
+{s:"Direito Administrativo",q:"A revogação de um ato administrativo válido, por razões de conveniência e oportunidade, produz efeitos:",o:["retroativos (ex tunc).","a partir da revogação (ex nunc).","apenas após decisão judicial.","somente para atos vinculados.","nulos desde a origem."],a:1,w:"Revogação olha para frente: ex nunc. Quem retroage é a anulação de ato ilegal (ex tunc). Trocar os dois é o erro número um em atos administrativos."},
+{s:"Direito Penal",q:"Elaborar documento formalmente autêntico, mas com declaração falsa sobre fato juridicamente relevante, configura, em tese:",o:["falsidade material.","falsidade ideológica.","uso de documento falso.","estelionato.","falsa identidade."],a:1,w:"Bizú MCP: material mexe na FORMA (assinatura imitada, rasura); ideológica mexe no FATO (documento verdadeiro, declaração falsa dentro dele). É o art. 299 do CP — e exibir o documento como autêntico puxa o art. 304."},
+{s:"Processo Penal",q:"Em regra, o inquérito policial deve ser concluído no prazo de:",o:["10 dias, se o indiciado estiver preso, e 30 dias, se estiver solto.","30 dias, se preso, e 10 dias, se solto.","5 dias, preso ou solto.","60 dias em qualquer caso.","90 dias, prorrogáveis automaticamente."],a:0,w:"CPP, art. 10: preso, 10 dias contados da prisão; solto, 30 dias. A Vunesp inverte os prazos na alternativa para pegar quem decorou sem entender a lógica — preso tem pressa."},
+{s:"Direito Processual Civil",q:"Segundo o CPC, a citação válida, ainda quando ordenada por juiz incompetente:",o:["não produz efeito algum.","induz litispendência, torna litigiosa a coisa e constitui em mora o devedor.","só vale se o réu comparecer espontaneamente.","interrompe a prescrição apenas na ação de execução.","dispensa a intimação do autor."],a:1,w:"CPC, art. 240: citação válida induz litispendência, torna litigiosa a coisa, constitui em mora o devedor e interrompe a prescrição. É o artigo dos quatro efeitos — cai inteiro."},
+{s:"Redação",q:"Na dissertação argumentativa cobrada pela Vunesp, o texto deve apresentar, essencialmente:",o:["uma narrativa de fatos pessoais, em primeira pessoa.","uma tese sobre o tema, sustentada por argumentos e fechada com conclusão coerente.","apenas a opinião do candidato, sem justificativa.","versos e linguagem figurada predominante.","uma lista de tópicos, sem necessidade de parágrafos."],a:1,w:"Dissertação é prosa argumentativa: tese, argumentos que a sustentam e conclusão que fecha o raciocínio. Narrativa pessoal, verso e lista de tópicos fogem do gênero — e gênero errado derruba a nota."},
+{s:"Direito — Juizados",q:"Nos Juizados Especiais Criminais, consideram-se infrações penais de menor potencial ofensivo aquelas a que a lei comine pena máxima não superior a:",o:["1 ano.","2 anos.","3 anos.","4 anos.","5 anos."],a:1,w:"Lei nº 9.099/1995, art. 61: pena máxima de até 2 anos, cumulada ou não com multa. É esse teto que abre a porta da transação penal e da suspensão condicional do processo."},
+{s:"Direito Civil",q:"Prescreve em 3 anos a pretensão de:",o:["cobrar dívida líquida constante de instrumento público.","reparação civil.","reivindicar imóvel ocupado.","anular casamento.","cobrar aluguéis de prédios urbanos."],a:1,w:"Código Civil, art. 206, § 3º, V: reparação civil prescreve em 3 anos. Dívida líquida de instrumento público é 5 anos — a Vunesp mistura os prazos do art. 206 na mesma questão."}
+]},
+metro:{label:"Metrô-DF · Nível Médio",banca:"Quadrix (pré-edital)",product:"metro",cta:"Quero o kit Metrô-DF",extra:null,questions:[
+{s:"Português",q:"Assinale a alternativa em que o emprego da crase está correto:",o:["O trem chegou as 7 horas.","O trem chegou às 7 horas.","O trem chegou à 7 horas.","O trem chegou as sete horas e saiu à pressa.","Os passageiros voltaram à pé para casa."],a:1,w:"Hora determinada pede crase: às 7 horas. Antes de numeral sem artigo definido não há crase — e “desceram a plataforma” não tem preposição + artigo para fundir."},
+{s:"Português",q:"Assinale a frase correta quanto à concordância verbal:",o:["Haviam muitos passageiros na estação.","Havia muitos passageiros na estação.","Fazem dois dias que a linha está em manutenção.","Hão de haver trens extras no horário de pico.","Existia vagas no estacionamento da estação."],a:1,w:"“Haver” existencial e “fazer” de tempo são impessoais: havia, faz. Já “existir” concorda normalmente: existiam vagas."},
+{s:"Português",q:"Em “O operador conduziu o trem com atenção redobrada”, a expressão “com atenção redobrada” indica circunstância de:",o:["tempo.","lugar.","modo.","causa.","finalidade."],a:2,w:"“Com atenção redobrada” diz COMO ele conduziu: adjunto adverbial de modo. A Quadrix cobra função sintática com frases do cotidiano do cargo."},
+{s:"Português",q:"Assinale a alternativa em que todas as palavras estão grafadas corretamente:",o:["excessão, análise, tráfego.","exceção, análise, tráfego.","exceção, análize, tráfego.","excessão, análise, tráfico.","exceção, análise, trafego."],a:1,w:"Exceção com ç, análise com s e tráfego com acento (paroxítona terminada em ditongo). Grafia é ponto garantido para quem revisa a lista clássica."},
+{s:"Português",q:"Assinale a frase em que a regência está correta:",o:["O passageiro assistiu o embarque da plataforma.","O passageiro assistiu ao embarque da plataforma.","Obedeça as normas de segurança da estação.","Prefiro o metrô do que o ônibus.","O agente obedeceu as normas e assistiu o embarque."],a:1,w:"Assistir no sentido de presenciar pede “a” (assistiu ao embarque) e obedecer também (obedeça às normas). Preferir é “a”, nunca “do que”."},
+{s:"Raciocínio Lógico",q:"A negação de “Todos os trens estão no horário” é:",o:["Nenhum trem está no horário.","Pelo menos um trem não está no horário.","Todos os trens estão atrasados.","Alguns trens estão no horário.","Nenhum trem está atrasado."],a:1,w:"Negar o “todos” é apontar um fora da regra: pelo menos um não está no horário. “Nenhum” é o contrário, não a negação."},
+{s:"Raciocínio Lógico",q:"Se um trem percorre 60 km em 1 hora, mantida a velocidade média, em 25 minutos ele percorre:",o:["15 km.","20 km.","25 km.","30 km.","40 km."],a:2,w:"60 km/h é 1 km por minuto; em 25 minutos, 25 km. Converter a unidade antes de montar a conta evita a armadilha."},
+{s:"Raciocínio Lógico",q:"Em uma estação, os trens passam a cada 8 minutos. Se o último passou às 7h12, o próximo passará às:",o:["7h18.","7h20.","7h22.","7h24.","7h28."],a:1,w:"7h12 + 8 minutos = 7h20. Questão de intervalo simples — o ponto está em não tropeçar na soma dos minutos."},
+{s:"Raciocínio Lógico",q:"A proposição “Se o sinal está verde, então o trem avança” é equivalente a:",o:["Se o trem avança, então o sinal está verde.","Se o sinal não está verde, então o trem não avança.","Se o trem não avança, então o sinal não está verde.","O sinal está verde e o trem avança.","O sinal não está verde ou o trem não avança, sem equivalência."],a:2,w:"Contrapositiva: nega os dois lados e inverte. Recíproca e inversa são as alternativas-armadilha de sempre."},
+{s:"Legislação e Mobilidade",q:"Segundo a Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012), é princípio dessa política:",o:["a prioridade do transporte individual motorizado.","a acessibilidade universal e a equidade no acesso ao transporte público coletivo.","a proibição de integração entre modais.","a gratuidade universal para todos os usuários.","a extinção das tarifas de transporte."],a:1,w:"A lei coloca o transporte coletivo e a acessibilidade no centro: mobilidade é direito, com equidade no acesso. Carro individual é justamente o que a política tenta despriorizar."},
+{s:"Legislação e Mobilidade",q:"Nos veículos e estações de transporte coletivo, os assentos preferenciais destinam-se prioritariamente a:",o:["apenas a idosos acima de 80 anos.","pessoas com deficiência, idosos, gestantes, lactantes e pessoas com criança de colo.","servidores públicos em serviço.","passageiros com bagagem volumosa.","quem chegar primeiro, sem distinção."],a:1,w:"É o rol clássico da prioridade: deficiência, idade, gestação, lactação e criança de colo. Respeitar o assento preferencial é dever de cidadania — e tema certo de prova."},
+{s:"Legislação e Mobilidade",q:"A Lei Brasileira de Inclusão (Lei nº 13.146/2015) assegura à pessoa com deficiência, no transporte coletivo:",o:["apenas desconto na tarifa.","acessibilidade nos veículos, estações e terminais, com prioridade de embarque e desembarque.","atendimento somente em horário especial.","transporte separado dos demais passageiros.","isenção de qualquer regra de segurança."],a:1,w:"LBI: acessibilidade e prioridade, com inclusão no mesmo sistema — nada de segregação. A banca testa se você confunde inclusão com separação."},
+{s:"Legislação e Mobilidade",q:"O Código de Defesa do Consumidor aplica-se ao serviço de transporte público coletivo porque o passageiro é:",o:["servidor da concessionária.","destinatário final do serviço prestado mediante remuneração, ainda que por tarifa.","fiscal do contrato de concessão.","parte do poder concedente.","usuário gratuito, sem relação de consumo."],a:1,w:"Pagou tarifa, é consumidor: serviço adequado, eficiente e seguro é direito básico (CDC, art. 6º, X). Transporte público não está fora do CDC."},
+{s:"Específico — Operação e Segurança",q:"Diante de um objeto suspeito abandonado em uma estação, a conduta correta do agente é:",o:["abrir o objeto para verificar o conteúdo.","isolar a área, não tocar no objeto e acionar imediatamente a segurança e a supervisão.","levar o objeto para a sala dos funcionários.","anunciar no alto-falante que se trata de uma bomba.","ignorar, pois objetos esquecidos são comuns."],a:1,w:"Objeto suspeito não se toca: isola, afasta o público e aciona a segurança. Abrir ou transportar é o erro que a questão quer flagrar."},
+{s:"Específico — Operação e Segurança",q:"Em caso de princípio de incêndio em uma estação, a primeira providência é:",o:["tentar apagar o fogo sozinho, sem avisar ninguém.","acionar o alarme, comunicar a central de controle e iniciar a evacuação ordenada dos passageiros.","fechar todas as saídas para conter a fumaça.","desligar a iluminação da estação.","aguardar a chegada dos bombeiros sem evacuar."],a:1,w:"Alarme, comunicação e evacuação ordenada vêm antes de qualquer combate ao fogo. Saída fechada em incêndio é tragédia anunciada."},
+{s:"Específico — Operação e Segurança",q:"O sinal de emergência que indica parada imediata do trem deve ser obedecido:",o:["apenas se vier da central de controle.","imediatamente, por qualquer agente que o perceba, pois a segurança da circulação é prioridade.","somente em horário de pico.","apenas com autorização do supervisor.","depois de concluir a viagem até a estação final."],a:1,w:"Segurança da circulação não espera autorização: sinal de parada é parada. A hierarquia organiza o serviço, mas não atrasa uma emergência."},
+{s:"Específico — Operação e Segurança",q:"Ao presenciar um passageiro caindo na via entre o trem e a plataforma, o agente deve, prioritariamente:",o:["pular na via para resgatá-lo de imediato.","acionar a parada de emergência e comunicar a central para corte de energia e interdição da via, antes de qualquer acesso.","pedir que outros passageiros desçam para ajudar.","aguardar o próximo trem para sinalizar.","filmar a cena para o relatório."],a:1,w:"Via metroviária tem energia e circulação: primeiro para o trem e corta a energia, depois resgata. Herói sem procedimento vira segunda vítima."},
+{s:"Específico — Atendimento ao Público",q:"Um passageiro irritado reclama do atraso do trem em voz alta. A conduta profissional adequada é:",o:["responder no mesmo tom para impor respeito.","ouvir com calma, informar o que se sabe sobre a ocorrência e orientar sobre alternativas, sem discutir.","ignorar o passageiro e sair do local.","ameaçar chamar a polícia pela reclamação.","prometer que o trem chegará em um minuto, mesmo sem saber."],a:1,w:"Atendimento é escuta, informação verdadeira e orientação. Prometer o que não se sabe e discutir com o usuário são os dois erros clássicos da prova."},
+{s:"Específico — Atendimento ao Público",q:"No atendimento a uma pessoa com deficiência visual em uma estação, o agente deve:",o:["puxá-la pelo braço até o destino.","oferecer ajuda, identificar-se, perguntar como pode auxiliar e, se aceito, guiá-la oferecendo o braço e descrevendo o trajeto.","falar mais alto para que ela entenda.","pedir que ela aguarde um acompanhante.","evitar contato para não constranger."],a:1,w:"Autonomia primeiro: oferece, pergunta e guia do jeito certo — ela segura o seu braço, e você descreve obstáculos e degraus. Puxar pelo braço é o erro que a banca planta."},
+{s:"Específico — Primeiros Socorros",q:"Diante de uma pessoa desmaiada, mas respirando, a conduta inicial correta é:",o:["jogar água no rosto para acordá-la.","deitá-la de lado (posição lateral de segurança), afrouxar roupas apertadas e acionar o socorro.","dar água ou alimento imediatamente.","sacudir a pessoa com força.","sentá-la e pedir que caminhe."],a:1,w:"Respira, mas está inconsciente: posição lateral de segurança protege a via aérea até o socorro chegar. Água e comida em inconsciente causam engasgo."},
+{s:"Específico — Primeiros Socorros",q:"Em um sangramento externo intenso em um membro, a primeira medida de controle é:",o:["aplicar torniquete imediatamente em qualquer corte.","comprimir diretamente o local com pano limpo ou gaze, mantendo pressão e acionando o socorro.","lavar com álcool e aguardar.","elevar o membro e não tocar no ferimento.","aplicar gelo sobre o corte aberto."],a:1,w:"Compressão direta é a primeira linha do controle de hemorragia. Torniquete é recurso para sangramento que não cede à compressão — não é o primeiro passo."},
+{s:"Informática",q:"No Excel, para somar os valores das células de C2 até C9, a fórmula correta é:",o:["=SOMA(C2;C9)","=SOMA(C2:C9)","=TOTAL(C2:C9)","SOMA(C2:C9)","=C2+C9"],a:1,w:"Intervalo contínuo usa dois-pontos: =SOMA(C2:C9). Ponto e vírgula somaria só as duas pontas."},
+{s:"Informática",q:"Um e-mail que simula ser do banco e pede para clicar em um link e informar a senha é um exemplo de:",o:["backup.","phishing.","firewall.","antivírus.","criptografia."],a:1,w:"Phishing é a pescaria de dados: mensagem falsa que imita instituição confiável para roubar senha e dados. Banco não pede senha por link — nunca."},
+{s:"Ética e Serviço Público",q:"O servidor público que utiliza informações privilegiadas do cargo para beneficiar um amigo em uma licitação viola, principalmente, o princípio da:",o:["eficiência.","impessoalidade e o da moralidade administrativa.","publicidade.","legalidade estrita apenas.","hierarquia."],a:1,w:"Favorecer amigo é o oposto de impessoalidade e moralidade: a Administração trata todos com igualdade e probidade. É o LIMPE aplicado ao caso concreto."},
+{s:"Ética e Serviço Público",q:"São princípios expressos da Administração Pública no art. 37 da Constituição, EXCETO:",o:["legalidade.","impessoalidade.","moralidade.","razoabilidade.","eficiência."],a:3,w:"LIMPE: legalidade, impessoalidade, moralidade, publicidade e eficiência. Razoabilidade é princípio reconhecido, mas não está escrito no caput do art. 37."}
 ]}
 };
-var quizKey="pcto",quizIdx=0,quizSel=-1,quizAnswered=false,quizHits=[];
+var quizKey="pcto",quizIdx=0,quizSel=-1,quizAnswered=false,quizHits=[],quizQueue=[],quizMode="all",quizSubject=null,quizStreak=0;
 var LETTERS=["A","B","C","D","E"];
-function startQuiz(key){
-  quizKey=key;quizIdx=0;quizSel=-1;quizAnswered=false;quizHits=[];
-  document.querySelectorAll(".qtab").forEach(function(t){t.classList.toggle("on",t.dataset.quiz===key)});
-  renderQuestion();
+var REDUCED=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function buildQueue(){
+  var Q=QUIZ[quizKey],idx=Q.questions.map(function(_,i){return i});
+  if(quizSubject)idx=idx.filter(function(i){return Q.questions[i].s===quizSubject});
+  shuffle(idx);
+  if(!quizSubject&&quizMode==="quick")idx=idx.slice(0,10);
+  quizQueue=idx;
 }
+function renderQuizControls(){
+  var Q=QUIZ[quizKey],counts={},order=[];
+  Q.questions.forEach(function(q){if(!counts[q.s]){counts[q.s]=0;order.push(q.s)}counts[q.s]++});
+  document.querySelectorAll("[data-mode]").forEach(function(b){b.classList.toggle("on",b.dataset.mode===quizMode&&!quizSubject)});
+  var html='<button class="qsubj-chip'+(!quizSubject?" on":"")+'" data-subj="">Edital inteiro <b>'+Q.questions.length+"</b></button>";
+  html+=order.map(function(s){
+    return '<button class="qsubj-chip'+(quizSubject===s?" on":"")+'" data-subj="'+s+'">'+s+" <b>"+counts[s]+"</b></button>";
+  }).join("");
+  document.getElementById("quizSubjects").innerHTML=html;
+}
+function startQuiz(key){
+  quizKey=key;quizMode="all";quizSubject=null;
+  document.querySelectorAll(".qtab").forEach(function(t){t.classList.toggle("on",t.dataset.quiz===key)});
+  restartQuiz();
+}
+function restartQuiz(){
+  quizIdx=0;quizSel=-1;quizAnswered=false;quizHits=[];quizStreak=0;
+  buildQueue();renderQuizControls();renderQuestion();
+}
+function currentItem(){return QUIZ[quizKey].questions[quizQueue[quizIdx]]}
 function renderQuestion(){
-  var Q=QUIZ[quizKey],item=Q.questions[quizIdx],total=Q.questions.length;
+  var Q=QUIZ[quizKey],item=currentItem(),total=quizQueue.length;
+  var modeLabel=quizSubject?("Só "+quizSubject):(quizMode==="quick"?"Treino rápido":"Edital completo");
   var opts=item.o.map(function(o,i){
     return '<button class="qopt" data-opt="'+i+'"><span class="lt">'+LETTERS[i]+"</span><span>"+o+"</span></button>";
   }).join("");
-  document.getElementById("quizBody").innerHTML=
-    '<div class="qmeta"><span><b>'+Q.label+"</b> · "+Q.banca+'</span><span>Questão '+(quizIdx+1)+" de "+total+'</span><span>Acertos: <b id="qHits">'+quizHits.filter(Boolean).length+"</b></span></div>"+
-    '<div class="qbar"><i style="width:'+Math.round(quizIdx/total*100)+'%"></i></div>'+
+  var body=document.getElementById("quizBody");
+  body.innerHTML=
+    '<div class="qmeta"><span><b>'+Q.label+"</b> · "+Q.banca+'</span><span>'+modeLabel+'</span><span>Questão '+(quizIdx+1)+" de "+total+'</span><span>Acertos: <b id="qHits">'+quizHits.filter(Boolean).length+'</b></span>'+(quizStreak>=2?'<span class="qstreak" id="qStreak">Sequência de '+quizStreak+" acertos</span>":"")+"</div>"+
+    '<div class="qbar"><i id="qBarFill" style="width:'+Math.round(quizIdx/total*100)+'%"></i></div>'+
     '<p class="qsubj">'+item.s+"</p>"+
     '<p class="qtext">'+item.q+"</p>"+
     '<div class="qopts">'+opts+"</div>"+
     '<div class="qfeed" id="qFeed"></div>'+
     '<div class="qactions"><button class="btn btn-gold" id="qConfirm" disabled style="opacity:.45">Confirmar resposta</button></div>';
+  body.classList.remove("q-enter");void body.offsetWidth;body.classList.add("q-enter");
   quizSel=-1;quizAnswered=false;
   document.querySelectorAll("[data-opt]").forEach(function(b){
     b.addEventListener("click",function(){
@@ -1308,20 +1497,46 @@ function renderQuestion(){
   });
   document.getElementById("qConfirm").addEventListener("click",confirmAnswer);
 }
+function confettiBurst(){
+  if(REDUCED)return;
+  var shell=document.getElementById("quizShell");if(!shell)return;
+  var box=document.createElement("div");box.className="qconfetti";box.setAttribute("aria-hidden","true");
+  var colors=["#e8b33a","#f6cf6b","#25d366","#9cc6f5","#f2f6fc"];
+  for(var i=0;i<42;i++){
+    var p=document.createElement("span");
+    p.style.left=(Math.random()*100)+"%";
+    p.style.background=colors[i%colors.length];
+    p.style.animationDuration=(0.9+Math.random()*0.9)+"s";
+    p.style.animationDelay=(Math.random()*0.25)+"s";
+    p.style.transform="rotate("+(Math.random()*180)+"deg)";
+    box.appendChild(p);
+  }
+  shell.appendChild(box);
+  setTimeout(function(){box.remove()},2400);
+}
 function confirmAnswer(){
   if(quizAnswered||quizSel<0)return;
   quizAnswered=true;
-  var Q=QUIZ[quizKey],item=Q.questions[quizIdx],right=quizSel===item.a;
-  quizHits.push(right);var qh=document.getElementById("qHits");if(qh)qh.textContent=quizHits.filter(Boolean).length;
+  var item=currentItem(),right=quizSel===item.a,total=quizQueue.length;
+  quizHits.push(right);
+  quizStreak=right?quizStreak+1:0;
+  var qh=document.getElementById("qHits");if(qh)qh.textContent=quizHits.filter(Boolean).length;
+  var bar=document.getElementById("qBarFill");if(bar)bar.style.width=Math.round((quizIdx+1)/total*100)+"%";
   document.querySelectorAll("[data-opt]").forEach(function(b){
     b.disabled=true;var i=+b.dataset.opt;
+    b.classList.remove("sel");
     if(i===item.a)b.classList.add("right");
     else if(i===quizSel)b.classList.add("wrong");
+    else b.classList.add("dim");
   });
+  if(right)confettiBurst();
   var feed=document.getElementById("qFeed");
-  feed.innerHTML=(right?'<b class="ok">✓ Acertou, guerreiro.</b>':'<b class="no">✗ Caiu na pegadinha. Gabarito: '+LETTERS[item.a]+".</b>")+"<p>"+item.w+"</p>";
+  feed.innerHTML=(right
+    ?'<span class="qstamp ok">Acertou, guerreiro</span>'+(quizStreak>=3?' <span class="qstreak pop">Sequência de '+quizStreak+"</span>":"")
+    :'<span class="qstamp no">Caiu na pegadinha</span> <b class="no">Gabarito: '+LETTERS[item.a]+".</b>")
+    +"<p>"+item.w+"</p>";
   feed.classList.add("show");
-  var last=quizIdx===Q.questions.length-1;
+  var last=quizIdx===total-1;
   var actions=document.querySelector("#quizBody .qactions");
   actions.innerHTML='<button class="btn btn-gold" id="qNext">'+(last?"Ver meu placar":"Próxima questão →")+"</button>";
   document.getElementById("qNext").addEventListener("click",function(){
@@ -1329,32 +1544,50 @@ function confirmAnswer(){
   });
 }
 function renderScore(){
-  var Q=QUIZ[quizKey],total=Q.questions.length,hits=quizHits.filter(Boolean).length,pct=Math.round(hits/total*100);
-  var verdict=hits>=8?"Nível de aprovado em formação. Agora é constância e revisão para não perder ponto bobo.":
-    hits>=5?"Base existe, mas a banca ainda te pega nas pegadinhas. É exatamente isso que o treino comentado corrige.":
+  var Q=QUIZ[quizKey],total=quizQueue.length,hits=quizHits.filter(Boolean).length,pct=Math.round(hits/total*100);
+  var verdict=pct>=80?"Nível de aprovado em formação. Agora é constância e revisão para não perder ponto bobo.":
+    pct>=50?"Base existe, mas a banca ainda te pega nas pegadinhas. É exatamente isso que o treino comentado corrige.":
     "A banca te pegou — e é melhor descobrir isso aqui do que no dia da prova. Comece pelo material fechado no edital.";
-  var bySubj={};
-  Q.questions.forEach(function(item,i){
-    if(!bySubj[item.s])bySubj[item.s]={h:0,t:0};
+  var bySubj={},order=[];
+  quizQueue.forEach(function(qi,i){
+    var item=Q.questions[qi];
+    if(!bySubj[item.s]){bySubj[item.s]={h:0,t:0};order.push(item.s)}
     bySubj[item.s].t++;if(quizHits[i])bySubj[item.s].h++;
   });
-  var diag=Object.keys(bySubj).map(function(s){
+  var diag=order.map(function(s){
     return "<div><span>"+s+"</span><b>"+bySubj[s].h+"/"+bySubj[s].t+"</b></div>";
   }).join("");
-  document.getElementById("quizBody").innerHTML=
-    '<div class="qscore"><div class="qring" style="--pct:'+pct+'"><div><div><b>'+hits+"/"+total+"</b><span>"+pct+"% de acerto</span></div></div></div>"+
-    "<div><p class=\"qsubj\">Seu placar · "+Q.label+"</p>"+
+  var body=document.getElementById("quizBody");
+  body.innerHTML=
+    '<div class="qscore"><div class="qring" id="qRing" style="--pct:0"><div><div><b id="qRingNum">0/'+total+'</b><span id="qRingPct">0% de acerto</span></div></div></div>'+
+    "<div><p class=\"qsubj\">Seu placar · "+Q.label+(quizSubject?" · "+quizSubject:"")+"</p>"+
     '<p class="qtext" style="margin-bottom:6px">'+verdict+"</p>"+
     '<div class="qdiag">'+diag+"</div>"+
     '<div class="qactions" style="margin-top:6px">'+
     '<button class="btn btn-gold" data-open="'+Q.product+'">'+Q.cta+"</button>"+
     (Q.extra?'<button class="btn btn-ghost" data-open="'+Q.extra+'">'+Q.extraCta+"</button>":"")+
     '<button class="btn btn-ghost" id="qCopy">Copiar meu placar</button>'+
-    '<button class="btn btn-ghost" id="qAgain">Refazer o teste</button>'+
+    '<button class="btn btn-ghost" id="qAgain">Refazer com questões embaralhadas</button>'+
     "</div></div></div>";
-  document.getElementById("qAgain").addEventListener("click",function(){startQuiz(quizKey)});
+  body.classList.remove("q-enter");void body.offsetWidth;body.classList.add("q-enter");
+  if(pct>=70)confettiBurst();
+  var ring=document.getElementById("qRing"),num=document.getElementById("qRingNum"),pctEl=document.getElementById("qRingPct");
+  if(REDUCED){ring.style.setProperty("--pct",pct);num.textContent=hits+"/"+total;pctEl.textContent=pct+"% de acerto"}
+  else{
+    var t0=null;
+    function step(ts){
+      if(!t0)t0=ts;
+      var k=Math.min(1,(ts-t0)/900),e=1-Math.pow(1-k,3);
+      ring.style.setProperty("--pct",Math.round(pct*e));
+      num.textContent=Math.round(hits*e)+"/"+total;
+      pctEl.textContent=Math.round(pct*e)+"% de acerto";
+      if(k<1)requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  document.getElementById("qAgain").addEventListener("click",restartQuiz);
   document.getElementById("qCopy").addEventListener("click",function(){
-    var txt="Fiz o teste grátis MCP ("+Q.label+", padrão "+Q.banca+") e acertei "+hits+" de "+total+" questões ("+pct+"%). Bora treinar no nível da banca!";
+    var txt="Fiz o teste grátis MCP ("+Q.label+", padrão "+Q.banca+") e acertei "+hits+" de "+total+" questões ("+pct+"%). São 100 questões grátis, 25 por concurso, edital inteiro. Bora treinar no nível da banca!";
     if(navigator.clipboard&&navigator.clipboard.writeText){
       navigator.clipboard.writeText(txt).then(function(){showToast("Placar copiado! Cola onde quiser desafiar a tropa.")},function(){showToast(txt)});
     }else{showToast(txt)}
@@ -1363,6 +1596,27 @@ function renderScore(){
 document.getElementById("quizTabs").addEventListener("click",function(e){
   var t=e.target.closest("[data-quiz]");if(t)startQuiz(t.dataset.quiz);
 });
+document.getElementById("quizModes").addEventListener("click",function(e){
+  var b=e.target.closest("[data-mode]");if(!b)return;
+  quizMode=b.dataset.mode;quizSubject=null;restartQuiz();
+});
+document.getElementById("quizSubjects").addEventListener("click",function(e){
+  var b=e.target.closest("[data-subj]");if(!b)return;
+  quizSubject=b.dataset.subj||null;
+  if(quizSubject)quizMode="all";
+  restartQuiz();
+});
+/* filme animado: matéria em cartaz gira como vinheta */
+(function(){
+  var el=document.getElementById("filmWord");if(!el||REDUCED)return;
+  var words=["Processo Penal","Português","Direito Penal","Informática","Constitucional","Raciocínio Lógico","Legislação Especial","Matemática","Direitos Humanos","Administrativo"];
+  var i=0;
+  setInterval(function(){
+    i=(i+1)%words.length;
+    el.textContent=words[i];
+    el.classList.remove("swap");void el.offsetWidth;el.classList.add("swap");
+  },2100);
+})();
 startQuiz("pcto");
 
 /* ===== cards de divulgação ===== */
@@ -1581,11 +1835,13 @@ document.getElementById("promoGrid").addEventListener("click",function(e){
     var right=sel===item.a;
     body.querySelectorAll("[data-qday-opt]").forEach(function(b){
       b.disabled=true;var i=+b.dataset.qdayOpt;
+      b.classList.remove("sel");
       if(i===item.a)b.classList.add("right");
       else if(i===sel)b.classList.add("wrong");
+      else b.classList.add("dim");
     });
     var feed=document.getElementById("qdayFeed");
-    feed.innerHTML=(right?'<b class="ok">✓ Acertou, guerreiro. Dia começando do jeito certo.</b>':'<b class="no">✗ Caiu na pegadinha. Gabarito: '+LETTERS[item.a]+".</b>")+"<p>"+item.w+"</p>";
+    feed.innerHTML=(right?'<span class="qstamp ok">Acertou, guerreiro</span>':'<span class="qstamp no">Caiu na pegadinha</span> <b class="no">Gabarito: '+LETTERS[item.a]+".</b>")+"<p>"+item.w+"</p>";
     feed.classList.add("show");
     this.disabled=true;this.style.opacity=".45";this.textContent="Respondida — amanhã tem outra";
   });
