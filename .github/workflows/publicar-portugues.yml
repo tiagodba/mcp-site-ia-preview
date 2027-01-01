@@ -1,0 +1,16 @@
+name: Publicar Português grátis
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git mv -f site-mcp-carreiras-policiais.html index.html
+          git rm .github/workflows/publicar-portugues.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publicar Português grátis: substituir index.html"
+          git push
