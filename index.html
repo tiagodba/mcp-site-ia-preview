@@ -715,9 +715,9 @@ footer nav a:hover{color:var(--gold2)}
     <div class="hero-proof">
       <span><b>603 págs.</b> de apostila PCTO</span>
       <span><b>50 questões/dia</b> no grupo Missão PCTO</span>
-      <span><b>9 aulões</b> TJ-SP em áudio e vídeo</span><span><b>160 questões grátis</b> — 40 por concurso, edital inteiro</span>
+      <span><b>9 aulões</b> TJ-SP em áudio e vídeo</span><span><b>290 questões grátis</b> — uma prova inteira de cada concurso, no peso da banca</span>
     </div>
-    <a class="news-pill" href="#novidades"><span class="dot" aria-hidden="true"></span>Novidade de hoje: 160 questões grátis — 40 por concurso, edital inteiro →</a>
+    <a class="news-pill" href="#novidades"><span class="dot" aria-hidden="true"></span>Novidade de hoje: banco com 290 questões — prova inteira de cada concurso, no peso da banca →</a>
   </div></div>
 </div>
 
@@ -768,8 +768,8 @@ footer nav a:hover{color:var(--gold2)}
           <div class="ndate"><b>01</b><span>jan 2027</span></div>
           <div class="nbody">
             <p class="nmeta"><span class="ntag">Questões</span><span class="nwhen" data-news-when="2027-01-01">Hoje</span></p>
-            <h3>Banco de questões reequilibrado: 160 grátis</h3>
-            <p>Agora são <strong>40 questões por concurso</strong> — PCTO, PCMG, TJ-SP e a estreia do <strong>Metrô-DF</strong> — cobrindo <strong>todas as matérias do edital</strong>, com resposta animada e gabarito comentado. Dá para encarar o edital completo, o treino rápido de 10 ou uma matéria só.</p>
+            <h3>Banco de questões ampliado: 290 grátis, no peso da banca</h3>
+            <p>Agora o banco espelha <strong>a prova inteira de cada concurso, na distribuição do edital</strong>: <strong>PCTO 80</strong> (Informática 17), <strong>PCMG 80</strong>, <strong>TJ-SP 70</strong> (Português 16, Direito 30) e <strong>Metrô-DF 60</strong> — casos pesados no nível Cebraspe, FGV, Vunesp e Quadrix, com resposta animada e gabarito comentado. Encare a prova completa, o treino rápido de 10 ou uma matéria só.</p>
             <a class="nact" href="#questoes">Treinar agora, grátis →</a>
           </div>
         </article>
@@ -887,8 +887,8 @@ footer nav a:hover{color:var(--gold2)}
 
 <section id="questoes" style="padding-top:0"><div class="wrap">
   <div class="sec-head reveal">
-    <div><p class="eyebrow">Teste grátis · sem cadastro</p><h2>160 questões pesadas.<br>Edital inteiro.</h2></div>
-    <p>São <strong>40 questões por concurso</strong> — PCTO, PCMG, TJ-SP e Metrô-DF — cobrindo todas as matérias do edital, no padrão da banca e com gabarito comentado e animado. Encare o edital completo, faça o treino rápido de 10 ou ataque uma matéria só. No fim, o placar mostra onde você está forte e onde está sangrando ponto.</p>
+    <div><p class="eyebrow">Teste grátis · sem cadastro</p><h2>290 questões pesadas.<br>Prova inteira, peso da banca.</h2></div>
+    <p>O banco espelha <strong>a prova inteira de cada concurso, na mesma distribuição do edital</strong>: PCTO 80 questões (Informática com 17), PCMG 80, TJ-SP 70 (Português 16 e Direito 30) e Metrô-DF 60 — casos concretos no nível pesado de Cebraspe, FGV, Vunesp e Quadrix, com gabarito comentado e animado. Encare a prova completa, faça o treino rápido de 10 ou ataque uma matéria só. No fim, o placar mostra onde você está forte e onde está sangrando ponto.</p>
   </div>
   <div class="quiz-shell reveal" id="quizShell">
     <div class="quiz-film" aria-hidden="true">
@@ -898,7 +898,7 @@ footer nav a:hover{color:var(--gold2)}
         <p class="film-kicker">Missão Questões MCP</p>
         <h3>Agora cai <em class="film-word" id="filmWord">Processo Penal</em></h3>
         <p>Todas as matérias do edital entram na bateria — e cada resposta vem com carimbo, comentário e a pegadinha desmontada.</p>
-        <div class="film-badges"><span>160 questões grátis</span><span>4 concursos</span><span>Cebraspe · FGV · Vunesp · Quadrix</span></div>
+        <div class="film-badges"><span>290 questões grátis</span><span>4 concursos</span><span>Cebraspe · FGV · Vunesp · Quadrix</span></div>
       </div>
     </div>
     <div class="quiz-tabs" id="quizTabs" role="group" aria-label="Escolher concurso do teste">
@@ -909,7 +909,7 @@ footer nav a:hover{color:var(--gold2)}
     </div>
     <div class="quiz-controls" id="quizModes" role="group" aria-label="Modo de treino">
       <span class="qc-label">Modo</span>
-      <button class="qmode on" data-mode="all">Edital completo · 40 questões</button>
+      <button class="qmode on" data-mode="all">Prova completa · 80 questões</button>
       <button class="qmode" data-mode="quick">Treino rápido · 10 questões</button>
     </div>
     <div class="qsubjects" id="quizSubjects" role="group" aria-label="Treinar por matéria do edital"></div>
@@ -1224,7 +1224,7 @@ function openProduct(id){
   else if(p.priceValue){acts='<button class="btn btn-gold" id="goCheckout">Comprar agora · '+p.price+"</button>"}
   else{acts='<button class="btn btn-gold" id="goCheckout">Pedir orçamento</button>'}
   var quizKey=p.cat.indexOf("pcto")>-1?"pcto":(p.cat.indexOf("pcmg")>-1?"pcmg":(p.cat.indexOf("tjsp")>-1?"tjsp":(p.cat.indexOf("metro")>-1?"metro":null)));
-  if(quizKey)acts+='<button class="btn btn-ghost" id="goQuiz">Treinar 40 questões grátis</button>';
+  if(quizKey)acts+='<button class="btn btn-ghost" id="goQuiz">Treinar no banco grátis</button>';
   acts+='<button class="btn btn-ghost" data-close>Voltar</button>';
   document.getElementById("mActions").innerHTML=acts;
   setStep(1);
@@ -1737,6 +1737,406 @@ var QUIZ={
     ],
     "a": 1,
     "w": "O Tocantins foi desmembrado de Goiás, e a capital é Palmas, cidade planejada. Araguaína é polo importante, mas nunca foi capital."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Em uma investigação, o escrivão assina digitalmente o relatório com sua chave privada, e o delegado verifica a assinatura com a chave pública correspondente. Nessa situação, a verificação permite conferir a autoria e a integridade do documento, mas a assinatura, por si só, não torna o conteúdo do relatório sigiloso para quem tiver acesso ao arquivo.",
+    "s": "Informática",
+    "w": "Certo. A assinatura digital usa a chave privada para assinar e a pública para verificar autoria e integridade. Ela não equivale à cifragem do conteúdo; sigilo exige mecanismo próprio de criptografia. Pegadinha: confundir assinatura com confidencialidade."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Um investigado que utiliza VPN comercial em seu computador passa a navegar com anonimato absoluto: nem o provedor da VPN, nem os sites acessados, nem qualquer registro de conta utilizada por ele poderão associar sua atividade à sua identidade.",
+    "s": "Informática",
+    "w": "Errado. A VPN cifra o túnel até o servidor do provedor e mascara o IP perante o site, mas desloca a confiança para o provedor da VPN, que pode registrar conexões. Login em conta, cookies e fingerprinting também podem identificar o usuário. Pegadinha: VPN não é anonimato absoluto."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Ao apreender um computador ligado e desbloqueado, a equipe deve considerar a ordem de volatilidade das evidências: dados da memória RAM, conexões de rede ativas e processos em execução tendem a se perder se o equipamento for desligado imediatamente, razão pela qual sua coleta deve ser avaliada antes do desligamento.",
+    "s": "Informática",
+    "w": "Certo. Evidências voláteis, como RAM, conexões e processos, desaparecem ou se alteram com o desligamento. A coleta forense observa a volatilidade para preservar primeiro o que se perde mais rápido."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Em uma apuração de crime cibernético, o endereço MAC registrado nos logs da rede local constitui prova irrefutável da identidade do computador e de seu usuário, pois esse endereço é único, imutável e impossível de ser falsificado por software.",
+    "s": "Informática",
+    "w": "Errado. O MAC pode ser alterado por software (MAC spoofing), clonado ou virtualizado, e identifica uma interface de rede, não diretamente uma pessoa. Pegadinha: tratar identificador de rede como prova absoluta de autoria."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Em uma planilha do Excel, a fórmula =A1+B1*$C$1, ao ser copiada da célula D1 para a célula D2, transforma-se em =A2+B2*$C$2, pois o cifrão em $C$1 trava apenas a coluna C, mas não a linha 1.",
+    "s": "Informática",
+    "w": "Errado. Em $C$1 há referência absoluta de coluna e de linha; ao copiar para D2, a fórmula fica =A2+B2*$C$1. Pegadinha: $ antes da letra trava a coluna e $ antes do número trava a linha."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Em um sistema Linux, um arquivo de evidências com permissão 640 concede leitura e escrita ao proprietário, apenas leitura ao grupo e nenhuma permissão aos demais usuários, correspondendo a rw-r-----.",
+    "s": "Informática",
+    "w": "Certo. Na notação octal, 6 = leitura (4) + escrita (2); 4 = leitura; 0 = nenhuma permissão. Logo, 640 é rw-r-----, na ordem proprietário, grupo e outros."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Para se proteger de ransomware, uma delegacia mantém cópias de segurança segundo a regra 3-2-1, incluindo uma cópia offline ou imutável. Essa precaução é pertinente porque um backup permanentemente conectado à rede e acessível com as mesmas credenciais pode ser cifrado ou apagado pelo próprio ataque.",
+    "s": "Informática",
+    "w": "Certo. Backup online e gravável pode ser atingido pelo ransomware. Cópia offline ou imutável, isolada das credenciais usuais, preserva uma via de restauração."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Ao ativar o modo de navegação anônima do navegador em um computador da repartição, o usuário impede que o provedor de internet, o administrador da rede e os sites visitados tenham qualquer conhecimento dos endereços acessados, pois o modo anônimo cifra e oculta todo o tráfego.",
+    "s": "Informática",
+    "w": "Errado. O modo anônimo evita principalmente o registro local de histórico e cookies após o fechamento. Provedor, administrador da rede e sites ainda podem observar a atividade. Pegadinha: privacidade local não é invisibilidade na rede."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Está de acordo com a norma-padrão a frase: “O acordo foi firmado entre eu e o delegado, sem a presença de testemunhas”, pois, depois da preposição entre, deve-se empregar o pronome pessoal do caso reto.",
+    "s": "Português",
+    "w": "Errado. Depois de preposição, usa-se pronome oblíquo tônico: entre mim e o delegado. Pegadinha: eu é pronome reto, usado como sujeito, não regido por preposição nesse caso."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Na frase “Os investigadores, que estavam de plantão, atenderam à ocorrência”, as vírgulas indicam oração adjetiva explicativa; portanto, entende-se que todos os investigadores mencionados estavam de plantão, e não apenas uma parte deles.",
+    "s": "Português",
+    "w": "Certo. A oração adjetiva entre vírgulas é explicativa e se refere à totalidade do antecedente. Sem vírgulas, seria restritiva e selecionaria apenas os investigadores de plantão."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Está correta a regência verbal em: “O candidato prefere Direito Penal a Direito Administrativo”, pois o verbo preferir, no sentido de escolher uma coisa em detrimento de outra, constrói-se com objeto direto e objeto indireto introduzido pela preposição a, dispensando a locução do que.",
+    "s": "Português",
+    "w": "Certo. A construção normativa é preferir algo a outra coisa. Evita-se preferir algo do que outra coisa e também o reforço mais junto a preferir."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Está correta a concordância verbal em: “Vende-se viaturas apreendidas no leilão da próxima semana”, porque, com o pronome se, o verbo deve permanecer sempre na terceira pessoa do singular.",
+    "s": "Português",
+    "w": "Errado. Trata-se de voz passiva sintética: viaturas é sujeito paciente plural, logo o correto é vendem-se viaturas. Pegadinha: o se apassivador não congela o verbo no singular."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Está correto o emprego do vocábulo destacado em: “Foi formalizada a sessão dos direitos de uso do imóvel à Secretaria de Segurança”, tratando-se da transferência desses direitos a outro órgão.",
+    "s": "Português",
+    "w": "Errado. Transferência de direitos é cessão, com c. Sessão é reunião ou período de atividade, e seção é parte ou repartição. Pegadinha clássica de homófonos."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Um capital de R$ 1.000,00 aplicado a juros compostos de 10% ao mês, durante 2 meses, sem aportes nem retiradas, produz montante de R$ 1.210,00, correspondendo a juros de R$ 210,00 no período.",
+    "s": "Matemática e RLM",
+    "w": "Certo. M = 1.000 x 1,10² = 1.000 x 1,21 = R$ 1.210,00. Os juros são 1.210 - 1.000 = R$ 210,00. Pegadinha: nos compostos, o segundo mês incide sobre o montante já acrescido."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Em uma operação, de 400 mandados expedidos, 80 foram cumpridos no primeiro dia. Nessa situação, os mandados cumpridos correspondem a 25% do total expedido.",
+    "s": "Matemática e RLM",
+    "w": "Errado. 80/400 = 0,20 = 20%. Para ser 25% de 400, seriam necessários 100 mandados cumpridos."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "A proposição “Se o suspeito estava em Palmas no horário do fato, então ele não estava em Araguaína nesse mesmo horário” é logicamente equivalente à sua contrapositiva: “Se o suspeito estava em Araguaína no horário do fato, então ele não estava em Palmas nesse mesmo horário”.",
+    "s": "Matemática e RLM",
+    "w": "Certo. Toda condicional p → q equivale à contrapositiva ¬q → ¬p. Aqui, q é não estava em Araguaína; logo, ¬q é estava em Araguaína, e ¬p é não estava em Palmas."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Em um grupo de 100 candidatos, 60 estudam Direito Penal, 50 estudam Processo Penal e 20 estudam ambas as matérias. Nessas condições, exatamente 20 candidatos não estudam nenhuma das duas matérias.",
+    "s": "Matemática e RLM",
+    "w": "Errado. Quem estuda ao menos uma: 60 + 50 - 20 = 90. Logo, nenhuma das duas: 100 - 90 = 10 candidatos. Pegadinha: subtrair a interseção uma única vez."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Uma urna contém 3 bolas vermelhas e 2 azuis, indistinguíveis pelo tato. Retirando-se duas bolas sucessivamente, sem reposição, a probabilidade de ambas serem vermelhas é de 30%.",
+    "s": "Matemática e RLM",
+    "w": "Certo. P = 3/5 x 2/4 = 6/20 = 3/10 = 30%. Sem reposição, na segunda retirada restam 2 vermelhas em 4 bolas."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Se 6 agentes, trabalhando com a mesma produtividade, concluem a digitalização de um arquivo em 10 dias, então 15 agentes, nas mesmas condições, concluirão o mesmo serviço em 5 dias.",
+    "s": "Matemática e RLM",
+    "w": "Errado. É regra de três inversa: 6 x 10 = 60 agentes-dia; 60/15 = 4 dias. Pegadinha: mais agentes, menos dias, na proporção inversa."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Uma empresa vendeu mercadorias a prazo em janeiro e registrou a receita e o direito a receber. Em fevereiro, ao receber o valor do cliente em dinheiro, ela aumenta o caixa e reduz duplicatas a receber, sem registrar nova receita e sem alterar o total do ativo por esse recebimento.",
+    "s": "Contabilidade",
+    "w": "Certo. A receita foi reconhecida na venda, pelo regime de competência. No recebimento, há permuta dentro do ativo: entra caixa, sai direito a receber, sem nova receita."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Um equipamento adquirido por R$ 120.000,00, com valor residual estimado de R$ 20.000,00 e vida útil de 10 anos, depreciado pelo método linear, gera despesa anual de depreciação de R$ 12.000,00.",
+    "s": "Contabilidade",
+    "w": "Errado. Valor depreciável = 120.000 - 20.000 = 100.000. Dividido por 10 anos, a depreciação anual é de R$ 10.000,00. Pegadinha: excluir o valor residual da base."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Uma empresa prestou um serviço em dezembro de 2026, mas só recebeu o pagamento em janeiro de 2027. Pelo regime de competência, a receita deve ser reconhecida em dezembro de 2026, ainda que a entrada de caixa ocorra no exercício seguinte.",
+    "s": "Contabilidade",
+    "w": "Certo. No regime de competência, receita e despesa são reconhecidas no período do fato gerador, independentemente do recebimento ou pagamento, que segue o regime de caixa."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Uma empresa contraiu empréstimo cuja parcela final vence 18 meses após a data do balanço patrimonial. Nessa situação, todo o saldo desse empréstimo deve ser classificado no passivo circulante, pois a obrigação foi assumida no exercício corrente.",
+    "s": "Contabilidade",
+    "w": "Errado. Classifica-se no circulante a parcela exigível até o fim do exercício seguinte, em regra até 12 meses após o balanço. A parcela que vence em 18 meses é passivo não circulante. Pegadinha: importa o vencimento, não a data da contratação."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Segundo a Convenção Americana sobre Direitos Humanos e a jurisprudência do STF, ninguém pode ser preso por dívida civil, salvo o inadimplente de obrigação alimentar; por isso, é ilícita a prisão civil do depositário infiel no Brasil.",
+    "s": "Direitos Humanos",
+    "w": "Certo. O art. 7º, item 7, do Pacto de San José admite prisão por dívida apenas no caso de obrigação alimentar. A Súmula Vinculante 25 declara ilícita a prisão civil do depositário infiel."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Um indivíduo que se considere vítima de violação de direitos humanos por um Estado-parte da Convenção Americana pode apresentar sua petição diretamente à Corte Interamericana de Direitos Humanos, sem necessidade de passar previamente pela Comissão Interamericana.",
+    "s": "Direitos Humanos",
+    "w": "Errado. Indivíduos peticionam à Comissão Interamericana (art. 44). À Corte só podem submeter casos os Estados-partes e a Comissão (art. 61). Pegadinha: acesso individual é à Comissão, não diretamente à Corte."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Nos termos da Convenção contra a Tortura, nenhuma circunstância excepcional, como estado de guerra, instabilidade política interna ou emergência pública, pode ser invocada para justificar a prática de tortura.",
+    "s": "Direitos Humanos",
+    "w": "Certo. O art. 2º, item 2, da Convenção contra a Tortura veda expressamente qualquer justificativa excepcional para a tortura, proibição de caráter absoluto."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "O conjunto de dados 2, 4, 4, 4, 5, 5, 7, 9 tem média aritmética igual a 5, variância populacional igual a 4 e desvio-padrão populacional igual a 2.",
+    "s": "Estatística",
+    "w": "Certo. Média = 40/8 = 5. Soma dos quadrados dos desvios = 9+1+1+1+0+0+4+16 = 32; variância populacional = 32/8 = 4; desvio-padrão = raiz de 4 = 2."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Em um estudo, verificou-se correlação de 0,95 entre o número de viaturas em circulação em uma cidade e o número de ocorrências registradas. Esse coeficiente, por si só, comprova que o aumento de viaturas causa o aumento das ocorrências.",
+    "s": "Estatística",
+    "w": "Errado. Correlação forte indica associação linear, não causalidade. Pode haver variável de confusão, causalidade reversa ou mero registro mais eficiente das ocorrências. Pegadinha clássica: correlação não implica causa."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Os tempos de atendimento, em minutos, foram 3, 7, 9 e 15. Nessa situação, a mediana dos tempos é igual a 8 minutos.",
+    "s": "Estatística",
+    "w": "Certo. Com número par de observações ordenadas, a mediana é a média dos dois valores centrais: (7 + 9)/2 = 8 minutos."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Ao pesquisar a satisfação dos usuários de uma delegacia entrevistando apenas pessoas que compareceram voluntariamente em um único dia, o pesquisador elimina o viés de seleção simplesmente aumentando o tamanho da amostra, ainda que continue entrevistando somente esse mesmo grupo.",
+    "s": "Estatística",
+    "w": "Errado. Aumentar a amostra reduz o erro amostral aleatório, mas não corrige viés de seleção: entrevistar mais pessoas do mesmo grupo enviesado apenas reproduz o viés com mais precisão aparente."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Um agente público, no exercício de suas funções, causa dano a terceiro. Nessa situação, o Estado responde objetivamente pelos danos causados por seu agente nessa qualidade, assegurado o direito de regresso contra o agente nos casos de dolo ou culpa.",
+    "s": "Direito Administrativo",
+    "w": "Certo. É a regra do art. 37, § 6º, da CF: responsabilidade objetiva do Estado por atos de seus agentes, com regresso condicionado a dolo ou culpa do agente. Pegadinha: o regresso não é objetivo."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "No processo administrativo federal regido pela Lei nº 9.784/1999, o prazo geral para interposição de recurso administrativo contra decisão é de 15 dias, contados da ciência ou divulgação oficial da decisão recorrida.",
+    "s": "Direito Administrativo",
+    "w": "Errado. O art. 59 da Lei nº 9.784/1999 fixa prazo de 10 dias para o recurso administrativo, salvo disposição legal específica. Pegadinha de prazo: 10, não 15 dias."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Um brasileiro nato que comete crime comum no exterior não pode ser extraditado pelo Brasil. Já o brasileiro naturalizado pode ser extraditado em caso de crime comum praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes, na forma da lei.",
+    "s": "Direito Constitucional",
+    "w": "Certo. É o art. 5º, inciso LI, da CF: vedada a extradição de brasileiro nato; a do naturalizado só nas hipóteses constitucionais indicadas."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Um cidadão analfabeto, embora tenha o voto facultativo, pode candidatar-se ao cargo de vereador, pois a Constituição apenas torna o alistamento e o voto facultativos para os analfabetos, sem impor inelegibilidade.",
+    "s": "Direito Constitucional",
+    "w": "Errado. O art. 14, § 4º, da CF declara inelegíveis os inalistáveis e os analfabetos. O voto do analfabeto é facultativo (§ 1º, II), mas ele não pode ser candidato. Pegadinha: votar pode, ser votado não."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Em crime cometido sem violência ou grave ameaça à pessoa, se o agente, por ato voluntário, repara o dano ou restitui a coisa até o recebimento da denúncia ou da queixa, sua pena será reduzida de um a dois terços, configurando-se o arrependimento posterior.",
+    "s": "Direito Penal",
+    "w": "Certo. É o art. 16 do Código Penal: arrependimento posterior exige crime sem violência ou grave ameaça, reparação ou restituição voluntária até o recebimento da denúncia ou queixa, com redução de 1/3 a 2/3. Pegadinha: depois do recebimento, não se aplica o instituto."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Diante da urgência da investigação, o delegado de polícia pode decretar diretamente a prisão temporária do suspeito por até 10 dias, prorrogáveis por igual período, comunicando posteriormente o juiz competente.",
+    "s": "Processo Penal",
+    "w": "Errado. A prisão temporária da Lei nº 7.960/1989 é decretada pelo juiz, mediante representação da autoridade policial ou requerimento do MP, por 5 dias prorrogáveis por igual período em caso de extrema e comprovada necessidade; nos crimes hediondos e equiparados, o prazo é de 30 dias prorrogáveis. Pegadinhas: quem decreta é o juiz, e o prazo geral é 5, não 10 dias."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "O Bico do Papagaio, região do extremo norte do Tocantins, situa-se na área de confluência dos rios Tocantins e Araguaia, na divisa com os estados do Pará e do Maranhão.",
+    "s": "História e Geografia do Tocantins",
+    "w": "Certo. O Bico do Papagaio fica no extremo norte tocantinense, entre os rios Tocantins e Araguaia, que ali se encontram, fazendo divisa com Pará e Maranhão."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "A região do Jalapão, conhecida por suas dunas, fervedouros e chapadões, localiza-se no oeste do Tocantins, na divisa com o estado de Mato Grosso.",
+    "s": "História e Geografia do Tocantins",
+    "w": "Errado. O Jalapão fica no leste do Tocantins, próximo às divisas com Bahia, Piauí e Maranhão. O oeste do estado, divisa com Mato Grosso, é banhado pelo rio Araguaia e abriga a Ilha do Bananal."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "O estado do Tocantins faz divisa com seis unidades da federação: Pará, Maranhão, Piauí, Bahia, Goiás e Mato Grosso, não fazendo divisa com o Distrito Federal.",
+    "s": "História e Geografia do Tocantins",
+    "w": "Certo. São seis estados limítrofes: PA, MA, PI, BA, GO e MT. O Tocantins não confronta com o Distrito Federal, do qual é separado por Goiás."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Certo",
+     "Errado"
+    ],
+    "q": "Nos termos da Lei nº 12.850/2013, considera-se organização criminosa a associação de 3 ou mais pessoas, estruturalmente ordenada e caracterizada pela divisão de tarefas, com o objetivo de obter vantagem mediante a prática de infrações penais cujas penas máximas sejam iguais ou superiores a 4 anos.",
+    "s": "Legislação Especial",
+    "w": "Errado. O art. 1º, § 1º, da Lei nº 12.850/2013 exige associação de 4 ou mais pessoas e infrações com pena máxima superior a 4 anos, ou de caráter transnacional. Pegadinhas de número: são 4 pessoas e pena maior que 4 anos, não 3 pessoas e pena igual ou superior."
    }
   ]
  },
@@ -2266,6 +2666,526 @@ var QUIZ={
     ],
     "a": 1,
     "w": "Após o Estatuto da Pessoa com Deficiência, absolutamente incapaz é só o menor de 16 anos (art. 3º do CC). Os demais casos são de incapacidade relativa."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Apesar de a equipe ter reunido provas robustas, o delegado optou por realizar novas diligências antes do indiciamento.",
+     "Porque a equipe tinha reunido provas robustas, o delegado optou por realizar novas diligências antes do indiciamento.",
+     "Se a equipe tivesse reunido provas robustas, o delegado optaria por realizar novas diligências antes do indiciamento.",
+     "À medida que a equipe reunia provas robustas, o delegado optava por realizar novas diligências antes do indiciamento.",
+     "Logo que a equipe reuniu provas robustas, o delegado optou por realizar novas diligências antes do indiciamento."
+    ],
+    "q": "Em relatório, lê-se: “Embora a equipe tivesse reunido provas robustas, o delegado optou por realizar novas diligências antes do indiciamento.” A reescrita que mantém o sentido original é:",
+    "s": "Português",
+    "w": "Correta: A. “Embora” introduz concessão (fato real que não impediu o outro), equivalendo a “apesar de”. B transforma em causa; C, em hipótese/condição; D, em proporção/tempo simultâneo; E, em tempo imediato. Só A preserva a relação concessiva e os fatos."
+   },
+   {
+    "a": 2,
+    "o": [
+     "Não entregaram-lhe o relatório da perícia naquela noite.",
+     "Me entregaram ontem, na portaria, o ofício requisitado.",
+     "Jamais se apresentou à delegacia o suspeito intimado.",
+     "Entregaria-lhe o auto, se o escrivão o tivesse concluído.",
+     "Quando entregaram-me o mandado, já era madrugada."
+    ],
+    "q": "Assinale a frase em que a colocação do pronome átono está de acordo com a norma-padrão:",
+    "s": "Português",
+    "w": "Correta: C. “Jamais”, palavra negativa, atrai o pronome (próclise): “jamais se apresentou”. A exige próclise após “não”; B inicia frase com pronome átono, vedado na norma-padrão; D, no futuro do pretérito sem palavra atrativa, exige mesóclise (“entregar-lhe-ia”); E, “quando” atrai o pronome (“quando me entregaram”)."
+   },
+   {
+    "a": 4,
+    "o": [
+     "O bairro onde ocorreu o crime, a equipe recolheu cápsulas deflagradas.",
+     "O local que a vítima foi encontrada estava isolado pela perícia.",
+     "O laudo cujo o conteúdo era sigiloso foi juntado aos autos.",
+     "A testemunha que o depoimento dela foi gravado retornou à delegacia.",
+     "O investigador, cuja atuação foi elogiada pela chefia, presidiu a diligência."
+    ],
+    "q": "Assinale a frase correta quanto ao emprego do pronome relativo:",
+    "s": "Português",
+    "w": "Correta: E. “Cuja” indica posse (atuação do investigador), concorda com o substantivo seguinte e não admite artigo. A usa “onde” sem função locativa adequada e quebra a estrutura; C traz “cujo o”, incorreto; D e B empregam construção cortadora (“que... dela”/omissão da preposição), fora da norma-padrão: seria “cujo depoimento” e “em que/no qual a vítima foi encontrada”."
+   },
+   {
+    "a": 1,
+    "o": [
+     "As amostras coletadas serão analisadas pela perícia.",
+     "As amostras coletadas foram analisadas pela perícia.",
+     "As amostras coletadas tinham sido analisadas pela perícia.",
+     "Analisaram-se as amostras coletadas no local.",
+     "As amostras coletadas estavam sendo analisadas pela perícia."
+    ],
+    "q": "“A perícia analisou as amostras coletadas no local.” A transposição para a voz passiva analítica, sem alteração de tempo verbal, é:",
+    "s": "Português",
+    "w": "Correta: B. O objeto direto vira sujeito, o verbo vai para “ser + particípio” no mesmo tempo (pretérito perfeito: “foram analisadas”) e o sujeito vira agente da passiva. A está no futuro; C, no mais-que-perfeito composto; D é passiva sintética, não analítica; E indica ação em curso no passado."
+   },
+   {
+    "a": 3,
+    "o": [
+     "Se a câmera registrou o suspeito, então ele estava no local do crime.",
+     "Se o suspeito não estava no local do crime, então a câmera não o registrou.",
+     "O suspeito estava no local do crime e a câmera o registrou.",
+     "Se a câmera não registrou o suspeito, então ele não estava no local do crime.",
+     "A câmera registrou o suspeito ou ele não estava no local do crime, mas não ambos."
+    ],
+    "q": "Considere verdadeira a proposição: “Se o suspeito estava no local do crime, então a câmera o registrou.” Logo, é necessariamente verdadeira a proposição:",
+    "s": "Raciocínio Lógico",
+    "w": "Correta: D, a contrapositiva (P→Q equivale a ¬Q→¬P). A é a recíproca e B é a inversa, nenhuma equivalente à original. C afirma os dois fatos, o que a condicional não garante. E exclui o caso em que ambos são verdadeiros, permitido pela condicional."
+   },
+   {
+    "a": 0,
+    "o": [
+     "15",
+     "5",
+     "25",
+     "35",
+     "40"
+    ],
+    "q": "Numa delegacia com 100 servidores, 60 falam inglês, 45 falam espanhol e 20 falam os dois idiomas. O número de servidores que não falam nenhum dos dois é:",
+    "s": "Raciocínio Lógico",
+    "w": "Correta: A. Quem fala ao menos um idioma: 60+45−20=85 (subtrai-se a interseção contada duas vezes). Logo, nenhum dos dois: 100−85=15. As demais resultam de somar sem descontar a interseção ou de descontá-la em excesso."
+   },
+   {
+    "a": 2,
+    "o": [
+     "voltou a custar R$ 500,00.",
+     "passou a custar R$ 520,00.",
+     "passou a custar R$ 480,00, redução de 4%.",
+     "passou a custar R$ 450,00, redução de 10%.",
+     "passou a custar R$ 460,00, redução de 8%."
+    ],
+    "q": "Um colete custava R$ 500,00. Sofreu aumento de 20% e, meses depois, desconto de 20% sobre o novo preço. Ao final, em relação ao preço inicial, o colete:",
+    "s": "Raciocínio Lógico",
+    "w": "Correta: C. Aumento: 500×1,20=600. Desconto sobre 600: 600×0,80=480. Como as bases são diferentes, os percentuais não se anulam; 480/500=0,96, ou seja, redução final de 4%."
+   },
+   {
+    "a": 4,
+    "o": [
+     "a chave pública do perito gera a assinatura e a privada a verifica, garantindo sigilo do laudo.",
+     "qualquer pessoa com a chave pública pode gerar assinatura válida em nome do perito.",
+     "o hash criptografa o laudo inteiro e só quem tem a senha do perito consegue lê-lo.",
+     "a assinatura dispensa o hash, pois a chave pública reconstrói o documento original.",
+     "a chave privada do perito gera a assinatura e a pública a verifica; se o hash recalculado divergir, o documento foi alterado."
+    ],
+    "q": "Ao assinar digitalmente um laudo, o perito usa um par de chaves assimétricas e uma função hash do documento. Nesse esquema:",
+    "s": "Informática",
+    "w": "Correta: E. Na assinatura digital, assina-se (o hash) com a chave privada do signatário e verifica-se com a pública correspondente; divergência de hash revela alteração (integridade) e a posse da privada sustenta a autenticidade. A inverte as chaves; C confunde hash (resumo irreversível, sem sigilo) com criptografia; D e B são falsas porque a chave pública não assina nem reconstrói o documento."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Aprovado, pois a soma das notas supera 7.",
+     "Reprovado, pois a média é 6,5, menor que 7.",
+     "Aprovado, pois a média é 7,5.",
+     "Erro, porque a função SE não aceita outra função como argumento.",
+     "Reprovado, pois a média é 5,5."
+    ],
+    "q": "Numa planilha, A1 contém 8 e A2 contém 5. A fórmula =SE(MÉDIA(A1:A2)>=7;\"Aprovado\";\"Reprovado\") retorna:",
+    "s": "Informática",
+    "w": "Correta: B. MÉDIA(A1:A2)=(8+5)/2=6,5; como 6,5>=7 é falso, o SE retorna o terceiro argumento, “Reprovado”. A confunde soma com média; C e E erram a conta; D é falsa, pois funções podem ser aninhadas como argumento do SE."
+   },
+   {
+    "a": 3,
+    "o": [
+     "tem força de lei ordinária, como qualquer tratado.",
+     "tem status supralegal, mas sempre abaixo das leis complementares.",
+     "vale apenas como recomendação, sem força normativa interna.",
+     "é equivalente às emendas constitucionais.",
+     "só produz efeitos após referendo popular."
+    ],
+    "q": "Um tratado internacional de direitos humanos é aprovado pelo Congresso Nacional em dois turnos, em cada Casa, por três quintos dos votos dos respectivos membros. Nesse caso, segundo a Constituição Federal, o tratado:",
+    "s": "Direitos Humanos",
+    "w": "Correta: D. É o rito do art. 5º, § 3º, da CF: tratados de direitos humanos aprovados com quórum de emenda equivalem a emendas constitucionais. Sem esse quórum, o STF reconhece status supralegal (acima da lei ordinária, abaixo da Constituição) — por isso A e B erram. C e E não têm base constitucional."
+   },
+   {
+    "a": 0,
+    "o": [
+     "A Comissão Interamericana recebe petições de indivíduos e pode submeter o caso à Corte, se o Estado tiver aceitado sua jurisdição contenciosa.",
+     "O indivíduo pode acionar diretamente a Corte Interamericana, sem passar pela Comissão.",
+     "A Corte Interamericana julga pessoas físicas por crimes contra a humanidade.",
+     "As decisões da Comissão são sentenças executáveis como as da Corte, sem distinção.",
+     "O Brasil não reconheceu a jurisdição contenciosa da Corte Interamericana."
+    ],
+    "q": "Sobre o Sistema Interamericano de Direitos Humanos, assinale a afirmativa correta:",
+    "s": "Direitos Humanos",
+    "w": "Correta: A. No Pacto de San José, indivíduos peticionam à Comissão; só Comissão e Estados-partes podem submeter caso à Corte, e apenas contra Estado que aceitou a jurisdição contenciosa — o Brasil aceitou em 1998. B inverte o acesso; C confunde com tribunal penal internacional; D iguala recomendações da Comissão a sentenças da Corte; E é falsa."
+   },
+   {
+    "a": 2,
+    "o": [
+     "configura furto consumado, pois houve subtração de coisa alheia móvel.",
+     "configura furto culposo, punível com detenção.",
+     "é atípica, pois o erro de tipo essencial exclui o dolo e não há previsão de furto culposo.",
+     "configura apropriação indébita, pois ele já detinha a mala licitamente.",
+     "configura furto tentado, pois a devolução impediu a consumação."
+    ],
+    "q": "Num aeroporto, Carlos pega da esteira uma mala idêntica à sua, convencido de que é a dele, e vai embora. Descoberto o engano, devolve-a intacta. Penalmente, a conduta:",
+    "s": "Direito Penal",
+    "w": "Correta: C. Carlos desconhecia elemento do tipo (coisa alheia): erro de tipo essencial exclui o dolo (art. 20 do CP) e só permitiria punição culposa se prevista — furto culposo não existe. A ignora o elemento subjetivo; B inventa modalidade culposa; D exigiria posse lícita prévia com inversão do ânimo; E erra porque, sem dolo, não há sequer tentativa."
+   },
+   {
+    "a": 4,
+    "o": [
+     "tentativa de homicídio, com redução de um a dois terços.",
+     "homicídio consumado, pois já havia iniciado a execução.",
+     "tentativa de homicídio, sem qualquer benefício, pois o resultado só não ocorreu por circunstâncias alheias à sua vontade.",
+     "nada, pois o arrependimento posterior extingue a punibilidade.",
+     "apenas pelos atos já praticados, ou seja, lesão corporal leve, por arrependimento eficaz."
+    ],
+    "q": "Após ministrar veneno à vítima, arrependido, o agente a socorre e lhe aplica antídoto eficaz, impedindo a morte; a vítima sofre apenas lesão corporal leve. O agente responde por:",
+    "s": "Direito Penal",
+    "w": "Correta: E. Esgotada a execução, o agente impediu voluntariamente o resultado: arrependimento eficaz (art. 15 do CP), respondendo só pelos atos praticados (lesão leve). Não é tentativa comum (A/C), pois a não consumação decorreu da sua própria ação eficaz; B ignora a ausência do resultado morte; D confunde com arrependimento posterior (art. 16), que só reduz pena em crime sem violência e não extingue punibilidade."
+   },
+   {
+    "a": 1,
+    "o": [
+     "A instauração do inquérito policial interrompe o curso da prescrição.",
+     "O recebimento da denúncia é causa interruptiva da prescrição.",
+     "A prescrição, uma vez interrompida, retoma o curso contando o tempo já decorrido.",
+     "As causas suspensivas fazem o prazo recomeçar do zero após cessarem.",
+     "A prescrição não pode ser reconhecida de ofício pelo juiz."
+    ],
+    "q": "Sobre a prescrição da pretensão punitiva, assinale a afirmativa correta:",
+    "s": "Direito Penal",
+    "w": "Correta: B. O art. 117, I, do CP lista o recebimento da denúncia ou queixa como marco interruptivo. Inquérito não interrompe (A). Interrompida, a prescrição recomeça do zero (art. 117, § 2º), ao contrário de C; quem “pausa” e retoma do ponto é a suspensão, invertendo D. E é falsa: prescrição é matéria de ordem pública, reconhecível de ofício (art. 61 do CPP)."
+   },
+   {
+    "a": 3,
+    "o": [
+     "não responde pelo crime, pois não executou o núcleo do tipo.",
+     "responde apenas por favorecimento real.",
+     "responde como coautor, sem qualquer redução, pela teoria monista.",
+     "responde como partícipe, com pena reduzida de um sexto a um terço.",
+     "responde como partícipe, com pena reduzida de um a dois terços."
+    ],
+    "q": "Sabendo que o amigo praticaria um roubo, Paulo empresta-lhe o próprio carro para a fuga, sem participar da execução nem da divisão do produto. Sua contribuição é considerada de menor importância. Nesse caso, Paulo:",
+    "s": "Direito Penal",
+    "w": "Correta: D. Quem concorre para o crime incide nas penas a ele cominadas, na medida da culpabilidade (art. 29 do CP); participação de menor importância reduz a pena de 1/6 a 1/3 (§ 1º). A nega a punibilidade da participação; C ignora a redução legal; B exigiria auxílio após o crime, sem ajuste prévio; E traz fração da tentativa, não da participação menor."
+   },
+   {
+    "a": 0,
+    "o": [
+     "a lei nova retroage e extingue a punibilidade, cessando a execução e os efeitos penais da sentença.",
+     "a condenação permanece, pois a coisa julgada é intangível.",
+     "a lei nova só beneficia quem ainda não foi condenado definitivamente.",
+     "João deve cumprir a pena, mas terá os antecedentes apagados.",
+     "a descriminalização depende de indulto presidencial para alcançar condenados."
+    ],
+    "q": "João foi condenado definitivamente por conduta que, dois anos depois do trânsito em julgado, deixou de ser considerada crime por lei nova. Diante disso:",
+    "s": "Direito Penal",
+    "w": "Correta: A. Abolitio criminis: a lei posterior que deixa de considerar o fato criminoso extingue a punibilidade e faz cessar execução e efeitos penais, mesmo após o trânsito em julgado (art. 2º, caput, do CP; art. 107, III). B, C e E negam a retroatividade benéfica (art. 5º, XL, da CF); D mantém pena que a lei aboliu."
+   },
+   {
+    "a": 2,
+    "o": [
+     "presumido (ficto), do art. 302, IV, do CPP.",
+     "próprio (real), do art. 302, I, do CPP.",
+     "impróprio (quase flagrante), do art. 302, III, do CPP.",
+     "ilegal, pois a perseguição rompe a situação de flagrância.",
+     "diferido, dependente de autorização judicial posterior."
+    ],
+    "q": "Logo após roubar uma loja, o autor foge e é perseguido ininterruptamente pela polícia, sendo preso minutos depois, ainda em fuga. Trata-se de prisão em flagrante:",
+    "s": "Processo Penal",
+    "w": "Correta: C. Perseguido logo após a infração, em situação que faz presumir a autoria, configura o flagrante impróprio/quase flagrante (art. 302, III, do CPP). O próprio (I/II) exige estar cometendo ou acabar de cometer; o presumido (IV) é ser encontrado logo depois com instrumentos/objetos do crime. D e E não correspondem ao regime legal da perseguição imediata e contínua."
+   },
+   {
+    "a": 4,
+    "o": [
+     "são prova válida, pois o vício atinge só a interceptação, não o que dela decorreu.",
+     "são ilícitas apenas se a defesa arguir o vício na primeira oportunidade.",
+     "são válidas se o juiz convalidar posteriormente a interceptação.",
+     "são válidas porque prova material não se contamina por vício de prova oral.",
+     "são prova ilícita por derivação, inadmissível, pois obtidas a partir da interceptação ilegal, sem fonte independente."
+    ],
+    "q": "Interceptação telefônica ilegal revela o endereço de um depósito, onde a polícia apreende armas do crime. Não havia outra linha investigativa. Sobre as armas apreendidas:",
+    "s": "Processo Penal",
+    "w": "Correta: E. O art. 157, § 1º, do CPP torna inadmissíveis as provas derivadas das ilícitas (teoria dos frutos da árvore envenenada), salvo fonte independente ou descoberta inevitável — inexistentes no caso. A e D negam a derivação; C admite convalidação retroativa inexistente; B condiciona nulidade absoluta de prova ilícita à arguição tempestiva."
+   },
+   {
+    "a": 1,
+    "o": [
+     "a chegada do vestígio ao laboratório pericial.",
+     "o reconhecimento do vestígio como de interesse para a prova pericial, cabendo a quem o reconhecer preservá-lo.",
+     "a elaboração do laudo pericial pelo perito oficial.",
+     "a juntada do laudo aos autos do inquérito.",
+     "o recebimento da denúncia pelo juiz."
+    ],
+    "q": "A cadeia de custódia da prova, prevista nos arts. 158-A e seguintes do CPP, tem início com:",
+    "s": "Processo Penal",
+    "w": "Correta: B. O art. 158-A, § 1º, do CPP fixa o início no reconhecimento do elemento como vestígio de interesse probatório, com dever de preservação por quem o reconhecer, seguindo-se isolamento, fixação, coleta etc. As demais alternativas situam o início em etapas posteriores, quando a rastreabilidade já deveria estar assegurada."
+   },
+   {
+    "a": 3,
+    "o": [
+     "não pode arbitrar fiança em crime punido com reclusão.",
+     "pode arbitrar fiança apenas se o autuado for primário e tiver residência fixa.",
+     "só pode arbitrar fiança com autorização prévia do Ministério Público.",
+     "pode arbitrar a fiança, pois a pena máxima cominada não supera 4 anos.",
+     "não pode, porque fiança só é cabível após a audiência de custódia."
+    ],
+    "q": "Preso em flagrante por furto simples (pena de reclusão de 1 a 4 anos), o autuado pede fiança ainda na delegacia. O delegado de polícia:",
+    "s": "Processo Penal",
+    "w": "Correta: D. O art. 322 do CPP autoriza a autoridade policial a conceder fiança nas infrações cuja pena privativa de liberdade máxima não seja superior a 4 anos; acima disso, só o juiz. A cria vedação inexistente para reclusão; C e E inventam condições; B mistura requisitos de outras medidas — primariedade e residência influem no valor/cabimento judicial, não na competência do delegado definida pelo teto de pena."
+   },
+   {
+    "a": 0,
+    "o": [
+     "a retratação é inadmissível, pois só é cabível até o oferecimento da denúncia.",
+     "a retratação é possível até a sentença.",
+     "a retratação é possível até o recebimento da denúncia.",
+     "a retratação depende de concordância do acusado.",
+     "a retratação extingue o processo, mas não a punibilidade."
+    ],
+    "q": "Em crime de ação penal pública condicionada à representação, a vítima representou e o Ministério Público ofereceu denúncia. Arrependida, a vítima quer retratar-se da representação antes do recebimento da denúncia pelo juiz. Nesse caso:",
+    "s": "Processo Penal",
+    "w": "Correta: A. O art. 25 do CPP admite a retratação da representação somente até o oferecimento da denúncia; oferecida, torna-se irretratável, ainda que não recebida. C confunde oferecimento com recebimento; B estende o prazo sem base; D importa requisito da queixa (perdão); E inverte os efeitos."
+   },
+   {
+    "a": 2,
+    "o": [
+     "o direito de representação já decaiu, pois o prazo geral é de 6 meses.",
+     "a representação é tempestiva apenas se houver medida protetiva vigente.",
+     "a representação é tempestiva, pois o prazo decadencial é de 12 meses, contados do conhecimento da autoria.",
+     "o prazo é de 12 meses, contados da data do fato, ainda que a autoria seja desconhecida.",
+     "o prazo decadencial foi abolido para crimes de violência doméstica."
+    ],
+    "q": "Mulher vítima de lesão corporal em contexto de violência doméstica e familiar, crime de ação penal pública condicionada à representação, conhece a autoria no dia do fato, mas só procura a delegacia 10 meses depois para representar. Considerada a Lei nº 15.438/2026, que alterou o prazo decadencial nesses casos:",
+    "s": "Legislação Especial",
+    "w": "Correta: C. A Lei nº 15.438/2026 ampliou para 12 meses o prazo decadencial do direito de representação nos crimes de violência doméstica e familiar contra a mulher, contado do conhecimento da autoria — não se trata da Lei nº 15.358/2026 (Antifacção). A aplica o prazo geral de 6 meses; B cria condição inexistente; D erra o termo inicial; E exagera a alteração, que ampliou, não aboliu o prazo."
+   },
+   {
+    "a": 4,
+    "o": [
+     "mesmo privilegiado, o crime permanece hediondo para todos os fins, segundo o STF.",
+     "a redução é obrigatória em dois terços e extingue a pena de multa.",
+     "o benefício é vedado a quem transportava a droga entre estados.",
+     "a redução só cabe se a quantidade de droga for insignificante.",
+     "a pena pode ser reduzida de um sexto a dois terços, e o delito, nessa modalidade, não é equiparado a hediondo."
+    ],
+    "q": "Réu primário, de bons antecedentes, que não se dedica a atividades criminosas nem integra organização criminosa, é condenado por tráfico de drogas (art. 33 da Lei nº 11.343/2006). Sobre o chamado tráfico privilegiado:",
+    "s": "Legislação Especial",
+    "w": "Correta: E. O art. 33, § 4º, da Lei nº 11.343/2006 prevê redução de 1/6 a 2/3 preenchidos os requisitos cumulativos, e o STF firmou que o tráfico privilegiado não é crime hediondo/equiparado. B fixa fração única e afasta multa sem base; C e D criam vedações inexistentes (quantidade/natureza influem na fração, não no cabimento em abstrato); A contraria o entendimento do STF."
+   },
+   {
+    "a": 1,
+    "o": [
+     "posse irregular de arma de fogo de uso permitido (art. 12 do Estatuto do Desarmamento), por ser arma de uso permitido.",
+     "porte ilegal de arma de fogo de uso permitido (art. 14 do Estatuto do Desarmamento), punido com reclusão de 2 a 4 anos e multa.",
+     "porte ilegal de arma de fogo de uso restrito (art. 16), porque o porte em via pública equipara a arma a restrita.",
+     "contravenção penal de porte de arma, punível apenas com multa.",
+     "fato atípico, se ele não tiver antecedentes criminais."
+    ],
+    "q": "Sem autorização legal, um homem porta, na cintura, em via pública, revólver de uso permitido municiado. A conduta configura, em tese:",
+    "s": "Legislação Especial",
+    "w": "Correta: B. Portar arma de fogo de uso permitido fora de casa/dependência ou do local de trabalho, sem autorização, é o art. 14 da Lei nº 10.826/2003 (reclusão de 2 a 4 anos e multa). A confunde com posse (art. 12), que é manter a arma no domicílio ou local de trabalho. C erra porque o uso restrito decorre das características da arma, não do local do porte. D é falsa: é crime, não contravenção. E inventa excludente: ausência de antecedentes não torna o fato atípico."
+   },
+   {
+    "a": 3,
+    "o": [
+     "30 dias, improrrogáveis.",
+     "60 dias, renovável enquanto durar o inquérito.",
+     "10 dias, renovável uma única vez.",
+     "15 dias, renovável por igual período, comprovada a indispensabilidade do meio de prova.",
+     "15 dias, improrrogáveis em qualquer hipótese."
+    ],
+    "q": "Autorizada judicialmente a interceptação telefônica para investigação criminal, o prazo inicial de execução é de:",
+    "s": "Legislação Especial",
+    "w": "Correta: D. O art. 5º da Lei nº 9.296/1996 fixa 15 dias, renovável por igual tempo se comprovada a indispensabilidade. A, C e B erram o prazo; E nega a renovação expressamente prevista (a jurisprudência admite sucessivas renovações fundamentadas)."
+   },
+   {
+    "a": 0,
+    "o": [
+     "A infração antecedente pode ser qualquer infração penal, e o processo de lavagem é autônomo em relação ao do antecedente.",
+     "O processo por lavagem depende de condenação prévia pelo crime antecedente.",
+     "Só há lavagem se o crime antecedente for tráfico de drogas, terrorismo ou contrabando de armas.",
+     "Quem pratica o crime antecedente não pode responder também por lavagem dos próprios proventos.",
+     "A lavagem exige, necessariamente, a fase de integração, com reingresso do valor na economia formal."
+    ],
+    "q": "Sobre a lavagem de dinheiro (Lei nº 9.613/1998, com a redação da Lei nº 12.683/2012), assinale a afirmativa correta:",
+    "s": "Legislação Especial",
+    "w": "Correta: A. Desde 2012, o rol taxativo de antecedentes foi abolido: basta infração penal antecedente, e o art. 2º, II, prevê autonomia do processo de lavagem. C reproduz o regime anterior; B exige condenação prévia inexistente; D nega a autolavagem, admitida; E exige todas as fases (colocação, ocultação, integração), quando basta ocultar/dissimular a origem."
+   },
+   {
+    "a": 2,
+    "o": [
+     "importa reconhecimento de culpa e gera antecedentes criminais.",
+     "equivale a condenação, cabendo apelação quanto ao mérito da culpa.",
+     "não importa reincidência nem antecedentes, sendo registrada apenas para impedir novo benefício no prazo de 5 anos.",
+     "só é cabível em contravenções, nunca em crimes.",
+     "impede definitivamente qualquer outro benefício despenalizador futuro."
+    ],
+    "q": "No Juizado Especial Criminal, aceita pelo autor do fato a transação penal proposta pelo Ministério Público e homologada pelo juiz, a consequência é que a aceitação:",
+    "s": "Legislação Especial",
+    "w": "Correta: C. O art. 76, §§ 4º e 6º, da Lei nº 9.099/1995: a sanção transacionada não importa reincidência, é registrada só para impedir nova transação em 5 anos e não consta de certidão de antecedentes. A e B tratam como condenação; D ignora crimes de menor potencial ofensivo (pena máxima até 2 anos); E torna perpétua uma vedação temporária."
+   },
+   {
+    "a": 4,
+    "o": [
+     "é lícita, pois o mandado judicial autoriza o cumprimento a qualquer hora.",
+     "é lícita, porque busca domiciliar não se submete à inviolabilidade do domicílio.",
+     "é lícita, se houver dois policiais e testemunhas.",
+     "é ilícita apenas se houver arrombamento.",
+     "é ilícita, pois por determinação judicial só se pode entrar durante o dia; à noite, apenas com consentimento ou nas hipóteses excepcionais."
+    ],
+    "q": "Às 23h, policiais cumprem mandado judicial de busca e apreensão domiciliar, sem consentimento do morador e sem situação de flagrante, desastre ou socorro. A entrada:",
+    "s": "Direito Constitucional",
+    "w": "Correta: E. O art. 5º, XI, da CF: a casa é asilo inviolável; sem consentimento, só flagrante, desastre, socorro ou, durante o dia, determinação judicial. Mandado não autoriza entrada noturna. A, C e B ampliam a exceção; D restringe a ilicitude ao arrombamento, quando o vício é a própria entrada noturna sem amparo."
+   },
+   {
+    "a": 1,
+    "o": [
+     "A presunção de legitimidade é absoluta e não admite prova em contrário.",
+     "A imperatividade permite impor obrigações a terceiros independentemente de sua concordância, nos atos que a possuem.",
+     "A autoexecutoriedade está presente em todos os atos administrativos, inclusive na cobrança de multa.",
+     "A tipicidade dispensa previsão legal para a prática do ato.",
+     "Atos administrativos não podem ser revogados pela própria Administração."
+    ],
+    "q": "Sobre os atributos dos atos administrativos, assinale a afirmativa correta:",
+    "s": "Direito Administrativo",
+    "w": "Correta: B. Imperatividade é o atributo pelo qual certos atos se impõem ao administrado sem seu consentimento. A erra: a presunção de legitimidade/veracidade é relativa (juris tantum). C erra: autoexecutoriedade só existe quando prevista em lei ou em urgência, e a cobrança de multa exige execução judicial. D inverte a tipicidade (ato deve corresponder a figura legal). E nega a autotutela/revogabilidade de atos discricionários inconvenientes."
+   },
+   {
+    "a": 3,
+    "o": [
+     "a conduta culposa do agente continua configurando improbidade por dano ao erário.",
+     "a prescrição da ação de improbidade é de 5 anos contados do fato.",
+     "o rol de condutas que atentam contra os princípios da Administração é meramente exemplificativo.",
+     "exige-se dolo do agente, não bastando a mera voluntariedade ou a culpa, para a configuração do ato ímprobo.",
+     "a indisponibilidade de bens é automática com o ajuizamento da ação."
+    ],
+    "q": "Após a Lei nº 14.133/2021 alterar a Lei nº 8.429/1992, sobre a improbidade administrativa é correto afirmar que:",
+    "s": "Direito Administrativo",
+    "w": "Correta: D. A reforma de 2021 exigiu dolo (vontade livre e consciente de alcançar o resultado ilícito), afastando a improbidade culposa — logo A é falsa. O rol do art. 11 passou a ser taxativo (C falsa); a prescrição é de 8 anos do fato (art. 23), não 5 (B falsa); a indisponibilidade exige demonstração de perigo de dano/risco ao ressarcimento, não é automática (E falsa)."
+   },
+   {
+    "a": 0,
+    "o": [
+     "A prescrição atinge a pretensão, enquanto a decadência extingue o próprio direito potestativo pelo não exercício no prazo.",
+     "Os prazos de prescrição podem ser alterados por acordo das partes.",
+     "Decadência e prescrição são sinônimos, com os mesmos efeitos.",
+     "A renúncia à prescrição pode ocorrer antes de consumada, desde que expressa.",
+     "O juiz não pode reconhecer a decadência legal de ofício."
+    ],
+    "q": "Sobre prescrição e decadência no Código Civil, assinale a afirmativa correta:",
+    "s": "Direito Civil",
+    "w": "Correta: A. Prescrição extingue a pretensão (art. 189 do CC); decadência extingue o direito potestativo não exercido no prazo. B viola o art. 192 (prazos prescricionais não se alteram por acordo); C iguala institutos distintos; D viola o art. 191 (renúncia só após consumada e sem prejuízo de terceiros); E viola o art. 210 (decadência legal deve ser conhecida de ofício)."
+   },
+   {
+    "a": 2,
+    "o": [
+     "nulo de pleno direito, por objeto ilícito.",
+     "válido e inatacável, pois o risco é do comprador.",
+     "anulável por erro substancial quanto à qualidade essencial do objeto.",
+     "anulável por dolo do vendedor, ainda que sem má-fé.",
+     "inexistente, por falta de consentimento."
+    ],
+    "q": "Colecionador compra, por preço elevado, quadro que o vendedor e ele acreditavam ser obra de pintor famoso; perícia posterior revela ser cópia sem valor artístico. Não houve má-fé do vendedor. O negócio é:",
+    "s": "Direito Civil",
+    "w": "Correta: C. Erro sobre qualidade essencial do objeto, determinante da vontade, é erro substancial e torna o negócio anulável (arts. 138 e 139, I, do CC), no prazo decadencial de 4 anos. Não há nulidade (A) nem inexistência (E); B ignora o vício do consentimento; D exige dolo, que pressupõe má-fé/ardil do vendedor, afastada no caso."
+   },
+   {
+    "a": 4,
+    "o": [
+     "é impossível sem justo título e boa-fé, requisitos de qualquer usucapião.",
+     "depende de o proprietário não ter pago IPTU no período.",
+     "só se consumará aos 20 anos, prazo da usucapião extraordinária.",
+     "exige, além do tempo, que o imóvel não ultrapasse 250 m².",
+     "já se consumou, pois o prazo de 15 anos reduz-se a 10 quando o possuidor estabelece moradia habitual no imóvel."
+    ],
+    "q": "Família ocupa, de forma mansa, pacífica e ininterrupta, por 12 anos, imóvel urbano alheio como moradia habitual, sem justo título nem boa-fé, agindo como dona. Quanto à usucapião extraordinária:",
+    "s": "Direito Civil",
+    "w": "Correta: E. O art. 1.238 do CC dispensa justo título e boa-fé na usucapião extraordinária: 15 anos, reduzidos a 10 se o possuidor estabeleceu moradia habitual ou realizou obras/serviços produtivos — com 12 anos de moradia, o prazo já se cumpriu. A confunde com a ordinária; C traz prazo antigo; D importa o limite da usucapião especial urbana; B inventa requisito."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Ocorre a ritmo fixo de 1 °C por hora, permitindo datar a morte com precisão de minutos.",
+     "É influenciado por temperatura ambiente, massa corporal, vestimentas e causa da morte, servindo apenas como estimativa do intervalo post mortem.",
+     "Só começa após o desaparecimento completo da rigidez cadavérica.",
+     "É mais rápido em cadáveres obesos e bem agasalhados.",
+     "A temperatura retal igual à do ambiente indica morte ocorrida há menos de 2 horas."
+    ],
+    "q": "Sobre o resfriamento cadavérico (algor mortis), assinale a afirmativa correta:",
+    "s": "Medicina Legal",
+    "w": "Correta: B. O algor mortis segue curva variável conforme ambiente, constituição, roupas, umidade e circunstâncias da morte; é parâmetro estimativo, não relógio exato. A afirma precisão inexistente; C erra a cronologia (resfriamento e rigidez se sobrepõem); D inverte (gordura e agasalho retardam a perda de calor); E inverte a inferência, pois equalização térmica indica intervalo maior, não morte recentíssima."
+   },
+   {
+    "a": 3,
+    "o": [
+     "gasosa, coloração, coliquativa e esqueletização.",
+     "coloração, coliquativa, gasosa e esqueletização.",
+     "coliquativa, coloração, gasosa e esqueletização.",
+     "coloração, gasosa (enfisematosa), coliquativa e esqueletização.",
+     "esqueletização, coloração, gasosa e coliquativa."
+    ],
+    "q": "A sequência clássica das fases da putrefação cadavérica é:",
+    "s": "Medicina Legal",
+    "w": "Correta: D. A putrefação evolui da fase de coloração (mancha verde, em geral na fossa ilíaca direita), para a gasosa/enfisematosa (distensão por gases, circulação póstuma), depois coliquativa (liquefação dos tecidos) e, por fim, esqueletização. As demais embaralham a ordem clássica."
+   },
+   {
+    "a": 0,
+    "o": [
+     "sulco oblíquo, interrompido e mais profundo junto ao nó, no enforcamento; sulco horizontal, contínuo e de profundidade uniforme, no estrangulamento.",
+     "sulco horizontal e contínuo no enforcamento; sulco oblíquo e interrompido no estrangulamento.",
+     "ausência de sulco no enforcamento, sempre presente no estrangulamento.",
+     "fratura do osso hioide obrigatória no enforcamento e impossível no estrangulamento.",
+     "língua protrusa apenas no estrangulamento, nunca no enforcamento."
+    ],
+    "q": "No exame de cadáver vítima de asfixia mecânica por constrição do pescoço, diferencia enforcamento de estrangulamento, em regra:",
+    "s": "Medicina Legal",
+    "w": "Correta: A. No enforcamento, o peso do corpo traciona o laço: sulco oblíquo, descontínuo e desigual, mais marcado oposto ao nó. No estrangulamento, a força é aplicada pelo laço em torno do pescoço: sulco em geral horizontal, contínuo e uniforme. B inverte; C, D e E absolutizam sinais variáveis — hioide pode fraturar em ambos (mais no estrangulamento manual) e nenhum sinal isolado é obrigatório ou exclusivo."
+   },
+   {
+    "a": 2,
+    "o": [
+     "o cogumelo de espuma é sinal patognomônico, dispensando qualquer outro exame.",
+     "líquido nas vias aéreas prova, sozinho, que a vítima estava viva ao imergir.",
+     "os achados sustentam afogamento, mas devem ser valorados em conjunto com necropsia completa e circunstâncias, pois nenhum sinal isolado é absolutamente específico e é preciso afastar morte por outra causa com imersão posterior do corpo.",
+     "pulmões volumosos excluem afogamento e indicam apenas putrefação.",
+     "a ausência de água no estômago exclui o afogamento."
+    ],
+    "q": "Cadáver retirado de rio apresenta espuma esbranquiçada em boca e narinas (cogumelo de espuma), pulmões volumosos e líquido nas vias aéreas. Sobre o diagnóstico de afogamento:",
+    "s": "Medicina Legal",
+    "w": "Correta: C. Cogumelo de espuma, hiperinsuflação pulmonar, líquido e material estranho em vias aéreas/estômago são sinais clássicos, porém inespecíficos isoladamente; o diagnóstico é de conjunto e exige excluir trauma, intoxicação ou outra causa com lançamento posterior na água. A e B absolutizam sinais; D e E tiram conclusões excludentes sem base (água pode faltar no estômago e pulmão volumoso é achado típico, não excludente)."
+   },
+   {
+    "a": 4,
+    "o": [
+     "A cor amarelada indica lesão recentíssima, de poucas horas.",
+     "Equimoses profundas mudam de cor mais rápido que as superficiais.",
+     "Equimose esverdeada prova lesão com exatamente 24 horas.",
+     "A cor permite datar a lesão com precisão, independentemente de profundidade e localização.",
+     "A sequência usual é vermelho-violáceo, azulado, esverdeado e amarelado, com cronologia apenas aproximada e variável."
+    ],
+    "q": "Sobre a evolução cromática da equimose (espectro equimótico), assinale a afirmativa correta:",
+    "s": "Medicina Legal",
+    "w": "Correta: E. A degradação da hemoglobina produz a sucessão clássica violáceo→azulado→esverdeado→amarelado até desaparecer, mas os tempos variam com profundidade, extensão, região e indivíduo, servindo como estimativa. A inverte (amarelo é fase tardia); C e D afirmam precisão inexistente; B inverte, pois lesões profundas podem demorar a se exteriorizar e evoluir."
+   },
+   {
+    "a": 1,
+    "o": [
+     "reconhecimento visual por familiar, suficiente por si só.",
+     "exame odontolegal comparativo e/ou análise de DNA, confrontados com registros ante mortem.",
+     "medição da estatura, que individualiza o cadáver.",
+     "cor dos olhos, preservada pela carbonização.",
+     "grupo sanguíneo ABO, que identifica uma única pessoa."
+    ],
+    "q": "Cadáver carbonizado, sem impressões digitais aproveitáveis, precisa ser identificado. O método tecnicamente adequado, entre os abaixo, é:",
+    "s": "Medicina Legal",
+    "w": "Correta: B. Em carbonizados, arcada dentária (dentes resistem bem ao calor) e DNA, confrontados com prontuários/amostras de referência, são métodos identificadores. Reconhecimento visual é inviável e insuficiente (A); estatura (C) e grupo ABO (E) são apenas classificadores, compartilhados por muitos; D é falsa, pois tecidos moles oculares são destruídos."
+   },
+   {
+    "a": 3,
+    "o": [
+     "a presença de fuligem apenas na boca e nas narinas.",
+     "a retração dos tecidos com exposição óssea.",
+     "bolhas cutâneas vazias, sem líquido e sem halo hiperêmico.",
+     "fuligem nas vias aéreas inferiores associada a carboxi-hemoglobina elevada no sangue.",
+     "a posição de boxeador, por flexão dos membros."
+    ],
+    "q": "Em cadáver retirado de incêndio, indica que a vítima respirava durante o fogo (reação vital), e não que já estava morta antes das chamas:",
+    "s": "Medicina Legal",
+    "w": "Correta: D. Fuligem abaixo das cordas vocais/traqueia e brônquios e carboxi-hemoglobinemia significativa demonstram inalação de fumaça e absorção de CO em vida. Fuligem só na boca/narinas pode ser depósito passivo (A); bolha sem líquido/halo sugere queimadura post mortem (C); retração tecidual (B) e posição de boxeador (E, por desidratação/contração muscular pelo calor) ocorrem também no cadáver."
    }
   ]
  },
@@ -2796,6 +3716,396 @@ var QUIZ={
     ],
     "a": 1,
     "w": "LBI, art. 9º: atendimento prioritário em todas as instituições e serviços de atendimento ao público, incluído o acompanhante quando necessário."
+   },
+   {
+    "a": 1,
+    "o": [
+     "a demanda reprimida surgiu somente depois da ampliação do horário.",
+     "a capacidade adicional foi ocupada por atendimentos que já estavam represados, mantendo a fila.",
+     "a ampliação do horário foi inútil porque os servidores reduziram o ritmo de trabalho.",
+     "o cartório diminuiu a fila ao absorver a demanda reprimida.",
+     "a fila aumentou porque o novo horário atraiu pessoas sem demandas reais."
+    ],
+    "q": "Leia o trecho: “Embora o cartório tenha ampliado o horário de atendimento, a fila não diminuiu, pois a demanda reprimida absorveu toda a capacidade extra criada.” De acordo com o texto, é correto concluir que:",
+    "s": "Português",
+    "w": "A conjunção “embora” marca contraste e “pois” introduz a causa: havia demanda reprimida que ocupou a capacidade extra. Por isso, apesar da ampliação, a fila não diminuiu. As demais alternativas invertem ou acrescentam informações ausentes."
+   },
+   {
+    "a": 4,
+    "o": [
+     "Nunca entregaram me o mandado dentro do prazo estabelecido.",
+     "Nunca entregar-me-iam o mandado dentro do prazo estabelecido.",
+     "Nunca entregaram-me o mandado dentro do prazo estabelecido.",
+     "Nunca me entregarão-lhe o mandado dentro do prazo estabelecido.",
+     "Nunca me entregaram o mandado dentro do prazo estabelecido."
+    ],
+    "q": "Um escrevente redige um relatório e precisa empregar corretamente o pronome oblíquo. Assinale a frase correta quanto à colocação pronominal:",
+    "s": "Português",
+    "w": "A palavra negativa “nunca” atrai o pronome para antes do verbo, impondo a próclise: “Nunca me entregaram”. A mesóclise só cabe no futuro do presente ou do pretérito sem palavra atrativa, e a ênclise é vedada após “nunca”."
+   },
+   {
+    "a": 3,
+    "o": [
+     "por quê — porque",
+     "por que — porque",
+     "porquê — por quê",
+     "por que — porquê",
+     "porque — por que"
+    ],
+    "q": "Complete corretamente as lacunas da frase: “Não sei ______ o processo foi arquivado, mas o ______ do arquivamento consta expressamente da certidão.”",
+    "s": "Português",
+    "w": "Na primeira lacuna, “por que” equivale a “por qual motivo”, em interrogativa indireta. Na segunda, precedido do artigo “o”, “porquê” é substantivo e significa motivo. “Porque” introduz explicação e “por quê” aparece no fim da frase."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Prefiro arquivar por ordem cronológica a arquivar por ordem alfabética.",
+     "Prefiro arquivar por ordem cronológica em vez de por ordem alfabética do que outra.",
+     "Prefiro arquivar por ordem cronológica do que arquivar por ordem alfabética.",
+     "Prefiro mais arquivar por ordem cronológica que por ordem alfabética.",
+     "Prefiro arquivar por ordem cronológica do que por ordem alfabética."
+    ],
+    "q": "Ao organizar o arquivo, o escrevente declarou sua preferência. Assinale a frase correta quanto à regência do verbo “preferir”:",
+    "s": "Português",
+    "w": "“Preferir” é transitivo direto e indireto: prefere-se uma coisa a outra. Como o verbo já traz ideia de comparação, são incorretos “mais”, “do que” e construções redundantes."
+   },
+   {
+    "a": 3,
+    "o": [
+     "há — à",
+     "à — a",
+     "a — a",
+     "a — à",
+     "à — à"
+    ],
+    "q": "Complete corretamente as lacunas: “A diligência será cumprida ______ Campinas e, em seguida, o oficial retornará ______ sede do fórum.”",
+    "s": "Português",
+    "w": "“Campinas”, nome de cidade sem artigo definido, não admite crase: vai-se a Campinas e volta-se de Campinas. Já “sede” está determinada pelo artigo, e o verbo retornar pede a preposição “a”: retornará à sede."
+   },
+   {
+    "a": 4,
+    "o": [
+     "proibidas — proibido",
+     "proibido — proibida",
+     "proibido — proibido",
+     "proibida — proibida",
+     "proibida — proibido"
+    ],
+    "q": "Complete corretamente as lacunas do aviso afixado no arquivo: “É ______ a entrada de pessoas não autorizadas, mas também é ______ fumar neste local.”",
+    "s": "Português",
+    "w": "Com substantivo determinado pelo artigo, a expressão concorda com ele: “é proibida a entrada”. Com verbo no infinitivo, a forma fica invariável no masculino: “é proibido fumar”."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Os, processos que estavam conclusos, foram julgados.",
+     "Os processos, que estavam conclusos, foram julgados.",
+     "Os processos que estavam conclusos, foram julgados.",
+     "Os processos, que estavam conclusos foram julgados.",
+     "Os processos que estavam conclusos foram julgados."
+    ],
+    "q": "Em um relatório, o escrevente quer informar que todos os processos estavam conclusos e que todos foram julgados. Assinale a frase cuja pontuação expressa exatamente esse sentido:",
+    "s": "Português",
+    "w": "Entre vírgulas, a oração “que estavam conclusos” é adjetiva explicativa e refere-se a todos os processos. Sem vírgulas, seria restritiva, indicando apenas um subconjunto. As demais separam indevidamente sujeito e verbo ou deixam a vírgula sem fechamento."
+   },
+   {
+    "a": 1,
+    "o": [
+     "são tempestivos, mas apenas suspendem o prazo recursal, computando-se o período já transcorrido.",
+     "são tempestivos e interrompem o prazo para interposição do recurso, que recomeça por inteiro após a decisão dos embargos.",
+     "só seriam cabíveis se a sentença fosse contraditória, nunca em caso de omissão.",
+     "são incabíveis nos Juizados, devendo a omissão ser atacada diretamente por recurso inominado.",
+     "são intempestivos, pois o prazo é de dois dias, e apenas suspendem o prazo do recurso inominado."
+    ],
+    "q": "No Juizado Especial Cível, a parte vencida identifica omissão na sentença e opõe embargos de declaração no quinto dia contado da ciência da decisão. Segundo a Lei nº 9.099/1995, é correto afirmar que os embargos:",
+    "s": "Direito — Juizados",
+    "w": "Nos Juizados, os embargos de declaração cabem por obscuridade, contradição ou omissão, no prazo de cinco dias (arts. 48 e 49 da Lei nº 9.099/1995). O art. 50 determina a interrupção do prazo recursal, não mera suspensão: após a decisão, o prazo recomeça integralmente."
+   },
+   {
+    "a": 0,
+    "o": [
+     "a apelação não impede a eficácia da sentença que condena a pagar alimentos, ressalvada decisão judicial em sentido diverso.",
+     "a execução dos alimentos depende de confirmação prévia pelo tribunal.",
+     "a sentença só produz efeitos após o trânsito em julgado, por envolver direito de menor.",
+     "a apelação tem efeito suspensivo automático, como ocorre em todas as sentenças condenatórias.",
+     "o efeito suspensivo depende sempre de caução prestada pelo alimentante."
+    ],
+    "q": "Sentença condena o réu a pagar alimentos ao filho menor. O réu interpõe apelação tempestiva e sustenta que, enquanto o recurso não for julgado, nada poderá ser exigido. Segundo o CPC, nessa hipótese:",
+    "s": "Direito Processual Civil",
+    "w": "Embora a apelação, em regra, tenha efeito suspensivo, o art. 1.012, § 1º, II, do CPC excetua a sentença que condena a pagar alimentos: ela começa a produzir efeitos imediatamente após a publicação, salvo se o relator conceder efeito suspensivo nas hipóteses legais."
+   },
+   {
+    "a": 2,
+    "o": [
+     "presumir verdadeiros apenas os fatos documentados pelo autor.",
+     "decretar a procedência automática do pedido, sem exame das provas.",
+     "não aplicar a presunção de veracidade, porque o litígio versa sobre direito indisponível.",
+     "presumir verdadeiros os fatos, pois a revelia sempre produz esse efeito.",
+     "extinguir o processo sem resolução do mérito pela ausência de contestação."
+    ],
+    "q": "Em ação de investigação de paternidade, o réu é validamente citado, mas não apresenta contestação. O autor requer que todos os fatos alegados sejam presumidos verdadeiros em razão da revelia. Segundo o CPC, o juiz deve:",
+    "s": "Direito Processual Civil",
+    "w": "O art. 345, II, do CPC afasta o efeito material da revelia quando o litígio versar sobre direitos indisponíveis, como o estado de filiação. O réu revel não confessa automaticamente os fatos; o autor continua devendo prová-los."
+   },
+   {
+    "a": 4,
+    "o": [
+     "é permitida se houver suspeita fundada, ainda que sem ordem judicial.",
+     "é permitida, porque a investigação criminal afasta a inviolabilidade do domicílio.",
+     "depende apenas de autorização do delegado responsável pela investigação.",
+     "é permitida à noite, desde que os policiais estejam fardados e identificados.",
+     "é vedada, pois o domicílio é inviolável e a entrada sem consentimento só ocorre em flagrante delito, desastre, prestação de socorro ou, durante o dia, por determinação judicial."
+    ],
+    "q": "Durante a noite, policiais pretendem entrar, sem consentimento do morador e sem ordem judicial, na casa de um investigado apenas para procurar documentos, sem situação de flagrante, desastre ou necessidade de socorro. Segundo a Constituição Federal, a entrada:",
+    "s": "Direito Constitucional",
+    "w": "O art. 5º, XI, da Constituição protege a casa como asilo inviolável. Sem consentimento, só se entra em flagrante delito, desastre ou para prestar socorro; por determinação judicial, apenas durante o dia. Suspeita ou autorização policial não substituem a ordem judicial."
+   },
+   {
+    "a": 2,
+    "o": [
+     "inconstitucional apenas se o prazo estadual for menor que o previsto no CPC.",
+     "válida enquanto a União não editar norma geral sobre prazos de apelação.",
+     "inconstitucional, pois legislar sobre direito processual é competência privativa da União; aos Estados cabe, em competência concorrente, legislar sobre procedimentos em matéria processual, respeitadas as normas gerais federais.",
+     "válida, porque a organização judiciária estadual abrange a fixação de prazos recursais cíveis.",
+     "válida, porque os Estados têm competência concorrente para legislar sobre direito processual."
+    ],
+    "q": "Uma lei estadual cria novo prazo para a apelação cível nos processos que tramitam naquele Estado, sob o argumento de organizar os serviços judiciários locais. À luz da repartição constitucional de competências legislativas, essa lei é:",
+    "s": "Direito Constitucional",
+    "w": "O art. 22, I, da Constituição atribui privativamente à União legislar sobre direito processual, incluindo prazos recursais. A competência concorrente estadual do art. 24, XI, limita-se a procedimentos em matéria processual. A pegadinha está em confundir “processo” com “procedimento”."
+   },
+   {
+    "a": 4,
+    "o": [
+     "apenas o servidor responde, pois a responsabilidade estatal é sempre subsidiária e subjetiva.",
+     "o Estado só responde se a vítima provar culpa ou dolo do servidor.",
+     "a vítima deve acionar primeiro o servidor e só depois, se ele não pagar, o Estado.",
+     "o Estado responde objetivamente e nunca pode exercer regresso contra o servidor.",
+     "o Estado responde objetivamente pelos danos causados por seus agentes nessa qualidade, assegurado o direito de regresso contra o responsável em caso de dolo ou culpa."
+    ],
+    "q": "Uma viatura oficial, conduzida por servidor em serviço, colide com o automóvel de um particular, causando-lhe prejuízo comprovado e nexo causal com a atuação estatal, mas sem prova de culpa do motorista. Quanto à responsabilidade civil, é correto afirmar que:",
+    "s": "Direito Administrativo",
+    "w": "O art. 37, § 6º, da Constituição adota a responsabilidade objetiva do Estado pelos danos que seus agentes, nessa qualidade, causarem a terceiros, dispensando prova de culpa do agente. O regresso contra o servidor exige dolo ou culpa."
+   },
+   {
+    "a": 0,
+    "o": [
+     "só perde o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa ou avaliação periódica de desempenho, na forma de lei complementar e assegurada ampla defesa.",
+     "adquire estabilidade apenas após cinco anos de efetivo exercício.",
+     "pode ser exonerado livremente, pois a estabilidade só impede demissão disciplinar.",
+     "só pode ser desligado mediante indenização, sem necessidade de processo.",
+     "perde o cargo automaticamente se o chefe declarar a inconveniência de sua permanência."
+    ],
+    "q": "Servidor aprovado em concurso para cargo efetivo completa três anos de efetivo exercício e é aprovado na avaliação especial de desempenho. Meses depois, o chefe pretende exonerá-lo por simples inconveniência administrativa. Segundo a Constituição, o servidor estável:",
+    "s": "Direito Administrativo",
+    "w": "A estabilidade é adquirida após três anos de efetivo exercício, condicionada à avaliação especial de desempenho (art. 41 da Constituição). O servidor estável só perde o cargo nas hipóteses do art. 41, § 1º; inconveniência do chefe não é uma delas."
+   },
+   {
+    "a": 3,
+    "o": [
+     "peculato, porque ele buscava apropriar-se de valor relacionado ao cargo.",
+     "corrupção ativa, porque a vantagem foi solicitada a particular.",
+     "concussão, porque houve solicitação de vantagem por funcionário público.",
+     "corrupção passiva, porque solicitou vantagem indevida em razão da função, ainda que não a tenha recebido.",
+     "prevaricação, porque ele pretendia retardar ato de ofício."
+    ],
+    "q": "Um escrevente solicita a um advogado o pagamento de quantia indevida para agilizar a expedição de uma certidão que faz parte de suas atribuições. O advogado recusa e nada é pago. Em tese, a conduta do escrevente configura:",
+    "s": "Direito Penal",
+    "w": "O art. 317 do Código Penal pune solicitar, receber ou aceitar promessa de vantagem indevida em razão da função: é a corrupção passiva, consumada com a mera solicitação. Concussão exige “exigir”, com imposição ou ameaça; corrupção ativa é a conduta do particular que oferece ou promete."
+   },
+   {
+    "a": 1,
+    "o": [
+     "é pública incondicionada, devendo o Ministério Público denunciar independentemente da vontade da vítima.",
+     "é pública condicionada à representação da vítima, que não foi oferecida.",
+     "depende de requisição do Ministro da Justiça.",
+     "é privada, dependendo de queixa-crime da vítima no prazo decadencial.",
+     "só seria condicionada à representação se a vítima tivesse mais de 70 anos."
+    ],
+    "q": "Um homem maior e capaz é vítima de estelionato praticado por vizinho, sofrendo prejuízo patrimonial. A vítima procura a delegacia, relata os fatos, mas declara expressamente que não deseja a persecução penal do autor. Segundo o Código Penal, em regra, a ação penal por estelionato, nessa hipótese:",
+    "s": "Direito Penal",
+    "w": "O art. 171, § 5º, do Código Penal prevê ação penal pública condicionada à representação no estelionato, salvo quando a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz — hipóteses em que é incondicionada. A pegadinha inverte a exceção e a regra."
+   },
+   {
+    "a": 3,
+    "o": [
+     "somente após a manifestação do Ministério Público sobre a prisão.",
+     "em até cinco dias, prazo da prisão temporária comum.",
+     "em até 48 horas após o recebimento do auto pelo juiz.",
+     "no prazo máximo de 24 horas após a realização da prisão.",
+     "no primeiro dia útil seguinte, em razão do fim de semana."
+    ],
+    "q": "Uma pessoa é presa em flagrante às 23h de sexta-feira. A autoridade policial lavra o auto e o encaminha ao juiz. Segundo o Código de Processo Penal, a audiência de custódia deve ser realizada:",
+    "s": "Processo Penal",
+    "w": "O art. 310 do CPP determina que, recebido o auto de prisão em flagrante, o juiz promova a audiência de custódia no prazo máximo de 24 horas após a realização da prisão, com presença do preso, do Ministério Público e da defesa. O fim de semana não prorroga esse prazo."
+   },
+   {
+    "a": 4,
+    "o": [
+     "pode ser exercido a qualquer tempo enquanto não prescrever o crime.",
+     "ainda pode ser exercido, porque o prazo de seis meses conta-se da data do fato, e não do conhecimento da autoria.",
+     "foi extinto pela prescrição, contada da data do fato.",
+     "permanece íntegro, pois o prazo é prescricional de um ano.",
+     "foi extinto pela decadência, pois o prazo é de seis meses contados do dia em que a vítima veio a saber quem é o autor do crime."
+    ],
+    "q": "Em crime de ação penal privada, a vítima descobre a identidade do autor em janeiro, mas só procura advogado em setembro do mesmo ano para oferecer queixa-crime, sem qualquer causa de suspensão. Segundo o Código de Processo Penal, o direito de queixa:",
+    "s": "Processo Penal",
+    "w": "O art. 38 do CPP fixa prazo decadencial de seis meses para o exercício do direito de queixa, contado do dia em que a vítima vem a saber quem é o autor. Decadência extingue o direito e, em regra, não se suspende nem se interrompe; não se confunde com a prescrição do crime."
+   },
+   {
+    "a": 2,
+    "o": [
+     "inexistente, porque menor não pode figurar como parte em contrato.",
+     "nulo de pleno direito, porque todo menor de 18 anos é absolutamente incapaz.",
+     "anulável, porque os maiores de 16 e menores de 18 anos são relativamente incapazes e devem ser assistidos.",
+     "válido se o preço for justo, independentemente de assistência.",
+     "válido, porque aos 17 anos a pessoa já possui capacidade civil plena."
+    ],
+    "q": "Um jovem de 17 anos, sem assistência dos pais ou de tutor, vende sozinho um bem de seu patrimônio a terceiro. Segundo o Código Civil, esse negócio jurídico é, em regra:",
+    "s": "Direito Civil",
+    "w": "São absolutamente incapazes apenas os menores de 16 anos (art. 3º do Código Civil). Os maiores de 16 e menores de 18 anos são relativamente incapazes (art. 4º, I): seus atos, praticados sem assistência, são anuláveis, e não nulos."
+   },
+   {
+    "a": 3,
+    "o": [
+     "válido entre as partes, produzindo efeitos apenas contra terceiros de boa-fé.",
+     "eficaz até que o credor prejudicado obtenha sua anulação em ação própria.",
+     "rescindível somente se houver lesão ou estado de perigo.",
+     "nulo, não podendo ser confirmado nem convalescer pelo decurso do tempo, ressalvado o negócio dissimulado se válido na substância e na forma.",
+     "anulável no prazo de quatro anos, podendo ser confirmado pelas partes."
+    ],
+    "q": "Para fraudar credores, devedor e um amigo celebram contrato simulado de compra e venda de imóvel, sem qualquer intenção real de transferir a propriedade. Segundo o Código Civil, o negócio jurídico simulado é:",
+    "s": "Direito Civil",
+    "w": "O art. 167 do Código Civil declara nulo o negócio jurídico simulado, subsistindo o dissimulado se válido na substância e na forma. Negócio nulo não se confirma nem convalesce com o tempo (art. 169), ao contrário do anulável."
+   },
+   {
+    "a": 2,
+    "o": [
+     "=CONT.VALORES(B2:B21;\"Concluído\")",
+     "=SOMA(B2:B21;\"Concluído\")",
+     "=CONT.SE(B2:B21;\"Concluído\")",
+     "=PROCV(\"Concluído\";B2:B21;1;FALSO)",
+     "=SE(B2:B21=\"Concluído\";1;0)"
+    ],
+    "q": "Em uma planilha do Microsoft Excel em português, a coluna B, de B2 até B21, contém o status de processos, com valores como “Concluído” e “Pendente”. Para contar quantos processos estão com o status “Concluído”, a fórmula correta é:",
+    "s": "Informática",
+    "w": "A função CONT.SE conta as células de um intervalo que atendem a um critério: =CONT.SE(B2:B21;\"Concluído\"). CONT.VALORES conta células não vazias sem critério, e SOMASE somaria valores numéricos, não contaria ocorrências."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Mala Direta, na guia Correspondências.",
+     "Controlar Alterações, na guia Revisão.",
+     "Marca d'Água, na guia Design.",
+     "Sumário Automático, na guia Referências.",
+     "Quebra de Seção, na guia Layout."
+    ],
+    "q": "Ao revisar a minuta de um despacho no Microsoft Word, o escrevente precisa visualizar inserções e exclusões feitas por outro servidor e aceitar ou rejeitar cada alteração. O recurso adequado é:",
+    "s": "Informática",
+    "w": "O recurso Controlar Alterações, na guia Revisão, registra inserções, exclusões e formatações, permitindo aceitar ou rejeitar cada mudança. Mala direta gera documentos personalizados em lote e não serve ao controle de revisões."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Windows + D",
+     "Ctrl + Shift + Esc",
+     "Ctrl + Alt + Del",
+     "Alt + Tab",
+     "Windows + E"
+    ],
+    "q": "Um programa do cartório travou e o escrevente precisa abrir diretamente o Gerenciador de Tarefas do Windows, sem passar pela tela de opções de segurança. O atalho correto é:",
+    "s": "Informática",
+    "w": "Ctrl + Shift + Esc abre diretamente o Gerenciador de Tarefas. Ctrl + Alt + Del exibe a tela de segurança do Windows, na qual o Gerenciador é apenas uma das opções; Windows + E abre o Explorador de Arquivos e Alt + Tab alterna entre janelas."
+   },
+   {
+    "a": 2,
+    "o": [
+     "pagar o resgate, pois isso garante a recuperação integral dos arquivos.",
+     "manter o único backup em disco permanentemente conectado ao computador principal.",
+     "manter cópias de segurança atualizadas, versionadas e desconectadas da rede, com testes periódicos de restauração.",
+     "desativar o antivírus para evitar conflitos com os sistemas do cartório.",
+     "usar a mesma senha forte em todos os sistemas, para facilitar a memorização."
+    ],
+    "q": "Após um ataque de ransomware criptografar os arquivos de um setor, a chefia avalia medidas para reduzir o impacto de ataques futuros. A medida mais eficaz, entre as seguintes, é:",
+    "s": "Informática",
+    "w": "Backup versionado, desconectado da rede (offline) e com restauração testada permite recuperar os dados sem pagar resgate. Backup sempre conectado pode ser criptografado junto com os arquivos, e o pagamento não garante a devolução dos dados."
+   },
+   {
+    "a": 4,
+    "o": [
+     "Se o mandado não foi cumprido, então a certidão não foi juntada aos autos.",
+     "Se a certidão não foi juntada, então o mandado não foi cumprido.",
+     "O mandado não foi cumprido e a certidão não foi juntada aos autos.",
+     "O mandado não foi cumprido ou a certidão foi juntada aos autos.",
+     "O mandado foi cumprido e a certidão não foi juntada aos autos."
+    ],
+    "q": "Considere a proposição: “Se o mandado foi cumprido, então a certidão foi juntada aos autos.” A negação logicamente correta dessa proposição é:",
+    "s": "Raciocínio Lógico",
+    "w": "A negação de “Se P, então Q” é “P e não Q”: mantém-se o antecedente e nega-se o consequente. A alternativa com “se a certidão não foi juntada...” é a contrapositiva, equivalente à proposição original, e não sua negação."
+   },
+   {
+    "a": 0,
+    "o": [
+     "6",
+     "9",
+     "44",
+     "15",
+     "21"
+    ],
+    "q": "Em um setor com 50 servidores, 32 usam Excel, 27 usam Word e 15 usam ambos os programas. O número de servidores que não usam nenhum dos dois programas é:",
+    "s": "Raciocínio Lógico",
+    "w": "Quem usa pelo menos um programa: 32 + 27 − 15 = 44, pois os 15 que usam ambos foram contados duas vezes. Logo, não usam nenhum: 50 − 44 = 6. Somar 32 + 27 sem subtrair a interseção é a armadilha clássica."
+   },
+   {
+    "a": 3,
+    "o": [
+     "49",
+     "66",
+     "57",
+     "65",
+     "81"
+    ],
+    "q": "Na sequência numérica 3, 5, 9, 17, 33, ..., mantida a mesma regra de formação, o próximo termo é:",
+    "s": "Raciocínio Lógico",
+    "w": "As diferenças entre termos consecutivos são 2, 4, 8 e 16, dobrando a cada passo. A próxima diferença é 32, de modo que o termo seguinte é 33 + 32 = 65."
+   },
+   {
+    "a": 0,
+    "o": [
+     "8,3",
+     "8,0",
+     "9,0",
+     "8,5",
+     "7,9"
+    ],
+    "q": "Em um concurso, a nota final é a média ponderada de três provas com pesos 2, 3 e 5. Um candidato obteve notas 7, 8 e 9, respectivamente. Sua nota final é:",
+    "s": "Matemática",
+    "w": "Média ponderada: (7×2 + 8×3 + 9×5) ÷ (2+3+5) = (14 + 24 + 45) ÷ 10 = 83 ÷ 10 = 8,3. A alternativa 8,0 corresponde à média simples, que ignora os pesos — a armadilha da questão."
+   },
+   {
+    "a": 0,
+    "o": [
+     "2 horas",
+     "3 horas",
+     "2 horas e 30 minutos",
+     "9 horas",
+     "4 horas e 30 minutos"
+    ],
+    "q": "Uma torneira enche um reservatório vazio em 6 horas e outra, sozinha, enche o mesmo reservatório em 3 horas. Abertas simultaneamente, as duas torneiras enchem o reservatório em:",
+    "s": "Matemática",
+    "w": "Somam-se as vazões: em uma hora, a primeira enche 1/6 e a segunda 1/3 do reservatório, totalizando 1/6 + 1/3 = 1/2 por hora. Logo, o tempo total é de 2 horas. Tirar a média dos tempos (4h30) é o erro esperado."
+   },
+   {
+    "a": 2,
+    "o": [
+     "o IBS será federal e substituirá o Imposto de Renda das pessoas físicas.",
+     "a reforma criou uma nova CPMF sobre movimentações financeiras para substituir o ICMS.",
+     "o IBS, de competência de Estados e Municípios, substituirá gradualmente o ICMS e o ISS, enquanto a CBS, federal, substituirá o PIS e a Cofins.",
+     "os novos tributos entraram integralmente em vigor em 2024, extinguindo de imediato todos os tributos sobre o consumo.",
+     "a CBS será estadual e substituirá o ICMS e o ISS."
+    ],
+    "q": "A reforma tributária aprovada pela Emenda Constitucional nº 132/2023 redesenha a tributação sobre o consumo no Brasil. Sobre os novos tributos criados, é correto afirmar que:",
+    "s": "Atualidades",
+    "w": "A EC nº 132/2023 instituiu o IVA dual: o IBS (Imposto sobre Bens e Serviços), de Estados e Municípios, substituirá gradualmente ICMS e ISS; a CBS (Contribuição sobre Bens e Serviços), federal, substituirá PIS e Cofins, com transição ao longo dos próximos anos. As alternativas invertem as competências."
    }
   ]
  },
@@ -3325,6 +4635,266 @@ var QUIZ={
     ],
     "a": 1,
     "w": "CF, art. 32: o DF não pode ser dividido em municípios; organiza-se em regiões administrativas, com governador e Câmara Legislativa."
+   },
+   {
+    "a": 2,
+    "o": [
+     "Autorizar a abertura imediata de todas as portas, pois permanecer no trem parado é sempre mais perigoso do que caminhar pela via.",
+     "Desligar a iluminação de emergência para economizar bateria e aguardar em silêncio até o resgate chegar.",
+     "Manter os passageiros no interior, informar com calma a situação e as instruções recebidas do controle operacional, impedindo o desembarque por conta própria; eventual evacuação deve ser controlada e autorizada, com a via protegida.",
+     "Pedir que os passageiros mais fortes empurrem o trem até a estação seguinte, enquanto os demais permanecem sentados.",
+     "Abrir apenas as portas do lado oposto ao da passarela, para que os passageiros escolham o caminho mais curto até a saída."
+    ],
+    "q": "Um trem perde tração e para em trecho de túnel, sem fumaça nem incêndio, com iluminação de emergência acesa. Passageiros começam a tentar forçar as portas para descer à via. A conduta operacional correta é:",
+    "s": "Específico — Operação e Segurança",
+    "w": "Correta: C. Sem risco imediato dentro do trem, o desembarque espontâneo na via expõe o passageiro a queda, contato com equipamentos energizados e atropelamento por outro trem. A evacuação só ocorre de forma controlada, com autorização e proteção da via. Pegadinha: a alternativa A inverte a lógica de segurança — sair sem controle costuma ser o maior risco."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Solicitar, de forma firme e educada, que o passageiro libere a porta, verificar se não há pessoa ou objeto obstruindo o fechamento e só então permitir a sequência normal de partida, sem forçar o fechamento sobre o passageiro.",
+     "Acionar o fechamento repetidas vezes até que a porta vença a resistência do corpo do passageiro.",
+     "Autorizar a partida com a porta entreaberta, desde que o trem ande devagar até a próxima estação.",
+     "Empurrar o passageiro para dentro do trem e fechar a porta em seguida, para não atrasar a operação.",
+     "Ignorar a situação, pois segurar a porta é um direito do passageiro que pagou a passagem."
+    ],
+    "q": "Na plataforma, um passageiro segura a porta do trem com o corpo para esperar um acompanhante que ainda desce a escada, e o trem não consegue fechar as portas para partir. A conduta correta do agente é:",
+    "s": "Específico — Operação e Segurança",
+    "w": "Correta: A. Porta obstruída impede a partida segura pelo intertravamento; a solução é liberar a obstrução com comunicação firme, conferir o vão e retomar o procedimento normal. Pegadinhas: partir com porta aberta (C) e forçar o fechamento sobre a pessoa (B e D) criam risco de arrastamento e queda."
+   },
+   {
+    "a": 3,
+    "o": [
+     "Manter a velocidade normal, pois trem sobre trilhos não sofre aquaplanagem como automóvel.",
+     "Aumentar a velocidade para atravessar o trecho alagado em menos tempo de exposição.",
+     "Pedir aos passageiros que fechem as janelas e seguir viagem normalmente até o terminal.",
+     "Interromper ou restringir a circulação no trecho afetado, comunicar o controle operacional e só retomar após avaliação das condições da via e dos equipamentos, orientando os passageiros sobre a alteração do serviço.",
+     "Descer à via para medir a profundidade da água com uma régua antes de decidir se o trem passa."
+    ],
+    "q": "Após chuva intensa, forma-se lâmina de água sobre a via em trecho externo, cobrindo a base dos trilhos, e a água continua subindo. Diante desse cenário, a conduta operacional segura é:",
+    "s": "Específico — Operação e Segurança",
+    "w": "Correta: D. Água sobre a via pode esconder danos, afetar equipamentos elétricos e de sinalização e comprometer a frenagem e a aderência; a circulação é restringida até a avaliação técnica. Pegadinha: a alternativa A usa um fato parcial (não há aquaplanagem igual à do carro) para justificar uma conduta insegura."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Bloquear definitivamente as saídas de emergência para impedir que mais pessoas entrem na estação.",
+     "Controlar o acesso à plataforma de forma temporária e organizada, manter livres escadas, corredores e rotas de fuga, orientar o fluxo por avisos sonoros e reforçar a presença de agentes nos pontos de maior concentração.",
+     "Pedir que os passageiros se aproximem da borda da plataforma para liberar espaço no centro.",
+     "Desligar as escadas rolantes com passageiros sobre elas, para interromper a descida de imediato.",
+     "Anunciar que o serviço foi encerrado, mesmo sem decisão operacional, apenas para dispersar a multidão."
+    ],
+    "q": "Em horário de pico, a plataforma está muito cheia, passageiros ocupam a área próxima às escadas e às saídas, e novos usuários continuam descendo. A medida de segurança mais adequada é:",
+    "s": "Específico — Operação e Segurança",
+    "w": "Correta: B. Em superlotação, controla-se a entrada e preservam-se as rotas de fuga e o fluxo, com comunicação clara. Pegadinhas: bloquear saída de emergência (A) e aproximar a multidão da borda (C) aumentam o risco; anunciar encerramento falso (E) gera pânico e desinformação."
+   },
+   {
+    "a": 4,
+    "o": [
+     "Sinal apagado significa via livre, pois se houvesse restrição ele estaria vermelho.",
+     "Sinal apagado autoriza avançar na velocidade máxima para liberar o trecho rapidamente.",
+     "O condutor deve buzinar e avançar, presumindo que a falha é apenas da lâmpada.",
+     "O sinal apagado deve ser ignorado quando o trem está atrasado, para recuperar o horário.",
+     "A ausência de indicação deve ser tratada como a indicação mais restritiva: parar ou avançar somente com autorização expressa do controle operacional, nas condições por ele determinadas."
+    ],
+    "q": "Um trem se aproxima de um sinal de via que está totalmente apagado, sem indicação luminosa, em trecho onde normalmente há sinalização ativa. Pelo princípio de segurança ferroviária conhecido como fail-safe, a interpretação correta é:",
+    "s": "Específico — Operação e Segurança",
+    "w": "Correta: E. No princípio fail-safe, a falha do sistema conduz à condição mais segura/restritiva; sinal apagado não é via livre. Pegadinha clássica: interpretar a ausência de sinal vermelho como permissão (A, B e C), quando a lógica é exatamente a inversa."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Segurá-la pelo braço e conduzi-la rapidamente até o trem, para encerrar logo a situação.",
+     "Aproximar-se com calma, falar de forma simples e direta, oferecer um local mais tranquilo e com menos estímulos para aguardar, perguntar se ela deseja ajuda ou contato com um acompanhante e respeitar se ela não quiser ser tocada.",
+     "Falar bem alto e repetir as instruções várias vezes, para garantir que ela compreenda apesar do ruído.",
+     "Pedir que ela retire o cordão de girassol para não chamar a atenção dos outros passageiros.",
+     "Acionar imediatamente a segurança para retirá-la da estação, pois a agitação representa risco aos demais."
+    ],
+    "q": "Na estação, uma passageira com transtorno do espectro autista, identificada pelo cordão de girassol, fica muito agitada com o ruído e a aglomeração do horário de pico e tampa os ouvidos. A conduta inclusiva adequada do agente é:",
+    "s": "Específico — Atendimento ao Público",
+    "w": "Correta: B. A Lei Brasileira de Inclusão garante atendimento acessível e sem barreiras; reduzir estímulos, comunicar com clareza e respeitar a autonomia e o consentimento ao toque é a conduta adequada. Pegadinhas: tocar/conduzir sem consentimento (A), elevar a voz (C) e tratar a pessoa como ameaça (E) agravam a crise."
+   },
+   {
+    "a": 4,
+    "o": [
+     "Devolver o valor em espécie do próprio bolso para encerrar a reclamação rapidamente.",
+     "Dizer que o sistema nunca erra e que, portanto, a cobrança dupla é impossível.",
+     "Pedir a senha do cartão e os dados bancários completos do usuário para verificar o ocorrido ali mesmo.",
+     "Fotografar o documento do usuário com o celular pessoal e prometer resolver pelo aplicativo de mensagens.",
+     "Acolher a reclamação, registrar a ocorrência com data, horário e estação, informar o protocolo e o canal oficial de análise e eventual ressarcimento, sem prometer devolução imediata que não esteja ao seu alcance."
+    ],
+    "q": "Um usuário procura o agente afirmando que o cartão de transporte foi debitado duas vezes na mesma passagem pela catraca e exige o dinheiro de volta na hora, em espécie. A conduta profissional correta é:",
+    "s": "Específico — Atendimento ao Público",
+    "w": "Correta: E. O atendimento correto registra, protocola e orienta pelo canal oficial, com transparência sobre prazos. Pegadinhas: prometer o que não se pode cumprir, pedir senha/dados sensíveis (C) e usar celular pessoal com dados do usuário (D) violam segurança e proteção de dados."
+   },
+   {
+    "a": 2,
+    "o": [
+     "Falar português bem devagar e bem alto, repetindo a mesma frase até ele entender.",
+     "Apontar genericamente para a saída e deixar que ele se oriente sozinho na rua.",
+     "Usar recursos visuais disponíveis, como mapa da rede, pictogramas e a indicação do sentido da linha, confirmando a compreensão por gestos e, se necessário, recorrer a aplicativo tradutor ou colega que fale o idioma, sem constranger o usuário.",
+     "Pedir que ele compre um novo cartão, pois sem falar português não pode utilizar o serviço.",
+     "Solicitar que ele aguarde o fim do horário de pico para só então receber orientação."
+    ],
+    "q": "Um turista estrangeiro, que não fala português, mostra no celular o nome de um destino e parece perdido na estação. A conduta mais adequada do agente é:",
+    "s": "Específico — Atendimento ao Público",
+    "w": "Correta: C. Comunicação acessível usa apoio visual, confirmação da compreensão e recursos de tradução, mantendo a dignidade do usuário. Pegadinha: falar mais alto no idioma que a pessoa não domina (A) não resolve a barreira de comunicação."
+   },
+   {
+    "a": 3,
+    "o": [
+     "Colocar um objeto rígido entre os dentes dele para evitar que morda a língua.",
+     "Segurar firmemente os braços e as pernas para impedir os movimentos convulsivos.",
+     "Jogar água no rosto dele e oferecer água para beber assim que os movimentos diminuírem.",
+     "Afastar objetos que possam machucá-lo, proteger a cabeça com algo macio, afrouxar roupas apertadas, cronometrar a duração da crise, não colocar nada na boca, acionar o socorro e, após a crise, colocá-lo em posição lateral de segurança se estiver inconsciente e respirando.",
+     "Sentá-lo imediatamente em um banco e pedir que caminhe para recuperar a circulação."
+    ],
+    "q": "Na plataforma, um passageiro cai e apresenta convulsão, com movimentos involuntários e rigidez do corpo. A conduta correta de primeiros socorros é:",
+    "s": "Específico — Primeiros Socorros",
+    "w": "Correta: D. Na convulsão protege-se a pessoa de traumas, cronometra-se a crise e aciona-se o socorro, sobretudo se durar mais de 5 minutos ou se repetir. Pegadinhas perigosas: objeto na boca (A) causa fratura dentária e obstrução, e conter os movimentos à força (B) provoca lesões."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Não tentar recolocar o osso no lugar, cobrir o ferimento com material limpo sem pressionar o fragmento exposto, imobilizar o membro na posição encontrada, incluindo as articulações acima e abaixo da lesão, controlar o sangramento ao redor e acionar o socorro.",
+     "Empurrar o fragmento ósseo de volta para dentro e alinhar o braço antes de imobilizar.",
+     "Aplicar torniquete apertado acima da lesão como primeira medida, mesmo com sangramento moderado e controlável.",
+     "Pedir que o passageiro movimente os dedos e o punho repetidamente para verificar se o osso está quebrado.",
+     "Lavar o osso exposto com água e sabão e aplicar pomada antes de cobrir o ferimento."
+    ],
+    "q": "Após uma queda na escada da estação, um passageiro apresenta deformidade no antebraço, dor intensa e um fragmento ósseo exposto com sangramento moderado. A conduta correta até a chegada do socorro é:",
+    "s": "Específico — Primeiros Socorros",
+    "w": "Correta: A. Fratura exposta não se realinha no local: cobre-se, imobiliza-se na posição encontrada abrangendo as articulações vizinhas e controla-se o sangramento. Pegadinhas: recolocar o osso (B) agrava a lesão e contamina mais; torniquete (C) é medida extrema para hemorragia grave não controlável, não a primeira conduta aqui."
+   },
+   {
+    "a": 2,
+    "o": [
+     "Oferecer água e um comprimido para pressão, aguardando alguns minutos para ver se melhora.",
+     "Deitá-lo com as pernas elevadas e esperar a tontura passar antes de chamar ajuda.",
+     "Reconhecer os sinais de alerta de AVC, acionar imediatamente o socorro de emergência (192), anotar o horário em que os sintomas começaram, manter a pessoa em repouso e não oferecer alimento, bebida ou medicamento por conta própria.",
+     "Pedir que ele caminhe pela plataforma para estimular a circulação cerebral.",
+     "Aplicar gelo na cabeça e massagear o braço fraco até recuperar o movimento."
+    ],
+    "q": "Um passageiro idoso, de repente, fica com a boca torta, não consegue levantar um dos braços e passa a falar enrolado, embora esteja consciente. A conduta correta é:",
+    "s": "Específico — Primeiros Socorros",
+    "w": "Correta: C. Boca torta, fraqueza em um lado e fala alterada são sinais clássicos de AVC; o tempo é decisivo para o tratamento, por isso aciona-se o 192 de imediato e registra-se o horário de início. Pegadinha: dar água, comida ou remédio (A) traz risco de aspiração e atrasa o socorro."
+   },
+   {
+    "a": 1,
+    "o": [
+     "As vírgulas estão erradas porque nunca se usa vírgula antes de “que”.",
+     "As vírgulas transformam a oração “que utilizam o elevador” em explicativa, dando a entender que todos os passageiros utilizam o elevador; sem as vírgulas, a oração seria restritiva e se referiria apenas aos passageiros que utilizam o elevador.",
+     "As vírgulas indicam que “passageiros” é vocativo e que o aviso se dirige a pessoas ausentes.",
+     "As vírgulas são facultativas e não alteram em nada o sentido do aviso.",
+     "As vírgulas separam o sujeito do verbo, o que é obrigatório quando o sujeito é longo."
+    ],
+    "q": "Um aviso foi afixado na estação: “Passageiros, que utilizam o elevador, devem aguardar a liberação do agente.” Sobre o uso das vírgulas nesse aviso, é correto afirmar que:",
+    "s": "Português",
+    "w": "Correta: B. Oração adjetiva entre vírgulas é explicativa e generaliza; sem vírgulas, é restritiva e delimita um subconjunto — diferença decisiva no sentido do aviso. Pegadinhas: vírgula entre sujeito e verbo (E) é erro, e a vírgula aqui não é facultativa (D), pois muda a interpretação."
+   },
+   {
+    "a": 4,
+    "o": [
+     "O trem cujo o freio apresentou falha foi recolhido para manutenção.",
+     "A passageira cujo ela perdeu o cartão procurou o balcão de informações.",
+     "O agente, cujo ele orientou os passageiros, foi elogiado pela chefia.",
+     "A usuária que a bolsa dela ficou no trem registrou a ocorrência.",
+     "A estação cujo acesso principal está em reforma permanecerá aberta pelo acesso lateral."
+    ],
+    "q": "Assinale a alternativa em que o pronome relativo “cujo” está empregado corretamente, segundo a norma-padrão:",
+    "s": "Português",
+    "w": "Correta: E. “Cujo” indica posse e concorda com o termo possuído (“acesso”), sem artigo depois dele. Pegadinhas: “cujo o” (A), “cujo ela/ele” (B e C) e a construção com “dela” retomando o possuidor (D) são desvios clássicos cobrados pela banca."
+   },
+   {
+    "a": 0,
+    "o": [
+     "80",
+     "50",
+     "90",
+     "130",
+     "170"
+    ],
+    "q": "Em uma pesquisa com 200 usuários de uma estação, 130 utilizam o metrô, 90 utilizam ônibus e 50 utilizam os dois meios de transporte. O número de usuários pesquisados que utilizam somente o metrô é:",
+    "s": "Raciocínio Lógico",
+    "w": "Correta: A. Quem usa somente metrô é o total de usuários de metrô menos os que usam os dois: 130 − 50 = 80. Pegadinha: somar 130 + 90 − 50 = 170 calcula quem usa pelo menos um dos meios, não quem usa somente o metrô."
+   },
+   {
+    "a": 3,
+    "o": [
+     "Está de acordo com a lei, que prioriza o transporte individual motorizado por ser o modo mais utilizado.",
+     "Está de acordo com a lei, desde que as calçadas retiradas sejam compensadas com estacionamentos.",
+     "É neutra em relação à lei, pois a Política Nacional de Mobilidade Urbana não estabelece prioridades entre modos de transporte.",
+     "Contraria a diretriz legal de prioridade dos modos de transporte não motorizados sobre os motorizados e dos serviços de transporte público coletivo sobre o transporte individual motorizado.",
+     "Só seria ilegal se a cidade tivesse menos de 20 mil habitantes."
+    ],
+    "q": "Um plano de mobilidade propõe alargar vias para automóveis particulares, retirando espaço de calçadas e de corredores de transporte coletivo, sob o argumento de que o carro individual é mais rápido. À luz das diretrizes da Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012), essa proposta:",
+    "s": "Legislação e Mobilidade",
+    "w": "Correta: D. O art. 6º, II, da Lei nº 12.587/2012 estabelece como diretriz a prioridade do não motorizado sobre o motorizado e do coletivo sobre o individual motorizado. Pegadinha: a alternativa A inverte exatamente a prioridade prevista em lei."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Definir unilateralmente o valor da tarifa que considera justo para cada viagem.",
+     "Ser informado, nos pontos de embarque e desembarque e no interior dos veículos, sobre itinerários, horários, tarifas e modos de integração com outros sistemas de transporte.",
+     "Exigir que o trem pare fora das estações, no ponto mais próximo de sua residência.",
+     "Viajar sem pagar sempre que houver atraso superior a cinco minutos.",
+     "Ter assento garantido em qualquer horário, inclusive no pico, mediante reserva gratuita."
+    ],
+    "q": "Nos termos da Lei nº 12.587/2012, entre os direitos dos usuários do Sistema Nacional de Mobilidade Urbana está o de:",
+    "s": "Legislação e Mobilidade",
+    "w": "Correta: B. O art. 14 da Lei nº 12.587/2012 assegura ao usuário ser informado sobre itinerários, horários, tarifas e integração, além de receber serviço adequado e participar do planejamento. Pegadinhas: os demais itens inventam direitos que a lei não prevê, como tarifa definida pelo usuário ou gratuidade por atraso."
+   },
+   {
+    "a": 4,
+    "o": [
+     "=SE(B2>=5;\"ATRASADO\";\"NO HORÁRIO\")",
+     "=SE(B2>5;\"NO HORÁRIO\";\"ATRASADO\")",
+     "=SOMA(B2>5;\"ATRASADO\";\"NO HORÁRIO\")",
+     "=SE(B2<5;\"ATRASADO\";\"NO HORÁRIO\")",
+     "=SE(B2>5;\"ATRASADO\";\"NO HORÁRIO\")"
+    ],
+    "q": "Em uma planilha de controle operacional, a célula B2 registra o atraso de um trem em minutos. Para exibir “ATRASADO” somente quando o atraso for maior que 5 minutos e “NO HORÁRIO” nos demais casos, a fórmula correta é:",
+    "s": "Informática",
+    "w": "Correta: E. A função SE testa a condição B2>5 e retorna o primeiro valor se verdadeira e o segundo se falsa. Pegadinhas: “>=5” (A) marcaria como atrasado quem está exatamente em 5 minutos, contrariando o enunciado (“maior que 5”), e a alternativa B inverte os resultados."
+   },
+   {
+    "a": 2,
+    "o": [
+     "Aceitar o presente, desde que não prometa nada em troca ao fornecedor.",
+     "Aceitar e doar o presente a uma instituição de caridade, sem comunicar a chefia.",
+     "Recusar a vantagem, não se deixar influenciar em decisões futuras e comunicar o fato à chefia ou à instância competente, conforme as normas de conduta aplicáveis.",
+     "Aceitar apenas se o presente for entregue fora do horário e do local de trabalho.",
+     "Pedir que o fornecedor converta o presente em dinheiro para facilitar a recusa posterior."
+    ],
+    "q": "Um fornecedor de peças de manutenção, interessado em futuros contratos, oferece a um empregado público um presente de alto valor, afirmando que é “só uma gentileza, sem compromisso”. A conduta ética correta é:",
+    "s": "Ética e Serviço Público",
+    "w": "Correta: C. Vantagem de interessado em contrato compromete a impessoalidade e a moralidade, mesmo sem promessa expressa; recusa-se e comunica-se. Pegadinhas: aceitar “sem compromisso” (A), doar por conta própria (B) ou receber fora do trabalho (D) não eliminam o conflito de interesses."
+   },
+   {
+    "a": 0,
+    "o": [
+     "O conjunto urbanístico do Plano Piloto, projetado por Lúcio Costa, com arquitetura de Oscar Niemeyer, foi reconhecido como Patrimônio Mundial pela UNESCO em 1987.",
+     "O reconhecimento ocorreu em 1960, no ato da inauguração, por ser a primeira capital planejada do mundo.",
+     "O título foi concedido apenas aos prédios do Congresso Nacional, projetados por Lúcio Costa.",
+     "Brasília foi reconhecida pela UNESCO em 2000, em razão da construção da Ponte JK.",
+     "O Plano Piloto foi projetado por Oscar Niemeyer e os prédios públicos, por Lúcio Costa, com reconhecimento em 1970."
+    ],
+    "q": "Um agente orienta turistas que desembarcam na estação central e perguntam por que o Plano Piloto de Brasília é considerado patrimônio mundial. A informação correta é que:",
+    "s": "Atualidades e DF",
+    "w": "Correta: A. O conjunto urbanístico-arquitetônico do Plano Piloto, de Lúcio Costa com edifícios de Oscar Niemeyer, entrou para a lista do Patrimônio Mundial da UNESCO em 1987. Pegadinhas: trocar os papéis dos dois (E) e deslocar o ano do reconhecimento para a inauguração (B) ou para obras posteriores (D)."
+   },
+   {
+    "a": 3,
+    "o": [
+     "Plano Piloto",
+     "Taguatinga",
+     "Águas Claras",
+     "Ceilândia",
+     "Gama"
+    ],
+    "q": "Considerando a distribuição populacional do Distrito Federal, a região administrativa mais populosa, importante polo de demanda do transporte público e atendida pelo metrô, é:",
+    "s": "Atualidades e DF",
+    "w": "Correta: D. Ceilândia é a região administrativa mais populosa do DF, à frente de Samambaia e do Plano Piloto, o que explica sua relevância na demanda por transporte. Pegadinha: confundir centralidade administrativa e econômica do Plano Piloto (A) com maior população residente."
    }
   ]
  }
@@ -3344,6 +4914,7 @@ function renderQuizControls(){
   var Q=QUIZ[quizKey],counts={},order=[];
   Q.questions.forEach(function(q){if(!counts[q.s]){counts[q.s]=0;order.push(q.s)}counts[q.s]++});
   document.querySelectorAll("[data-mode]").forEach(function(b){b.classList.toggle("on",b.dataset.mode===quizMode&&!quizSubject)});
+  var allBtn=document.querySelector('[data-mode="all"]');if(allBtn)allBtn.textContent="Prova completa · "+Q.questions.length+" questões";
   var html='<button class="qsubj-chip'+(!quizSubject?" on":"")+'" data-subj="">Edital inteiro <b>'+Q.questions.length+"</b></button>";
   html+=order.map(function(s){
     return '<button class="qsubj-chip'+(quizSubject===s?" on":"")+'" data-subj="'+s+'">'+s+" <b>"+counts[s]+"</b></button>";
@@ -3477,7 +5048,7 @@ function renderScore(){
   }
   document.getElementById("qAgain").addEventListener("click",restartQuiz);
   document.getElementById("qCopy").addEventListener("click",function(){
-    var txt="Fiz o teste grátis MCP ("+Q.label+", padrão "+Q.banca+") e acertei "+hits+" de "+total+" questões ("+pct+"%). São 160 questões grátis, 40 por concurso, edital inteiro. Bora treinar no nível da banca!";
+    var txt="Fiz o teste grátis MCP ("+Q.label+", padrão "+Q.banca+") e acertei "+hits+" de "+total+" questões ("+pct+"%). São 290 questões grátis: uma prova inteira de cada concurso, no peso da banca. Bora treinar no nível da banca!";
     if(navigator.clipboard&&navigator.clipboard.writeText){
       navigator.clipboard.writeText(txt).then(function(){showToast("Placar copiado! Cola onde quiser desafiar a tropa.")},function(){showToast(txt)});
     }else{showToast(txt)}
